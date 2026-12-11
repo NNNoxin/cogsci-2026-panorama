@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人脑如何学习分辨 A 与 B 的异同：认知科学调研与 mNGS 鉴别诊断经验笔记的对照</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif;margin:0;background:#f4f6fa;color:#1a1a1a;line-height:1.65}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 32px 60px;background:#fff}
+h1{font-size:26px;margin:0 0 6px;line-height:1.35}
+h2{font-size:20px;margin:36px 0 10px;border-bottom:2px solid #2b4c7e;padding-bottom:5px;color:#1f3a66}
+h3{font-size:17px;margin-top:22px;color:#243b5a}
+h4{font-size:15px;margin-top:14px;color:#333}
+.meta{color:#555;font-size:13px;margin-bottom:14px}
+.box{background:#f7f9fc;border:1px solid #d0d7de;border-radius:8px;padding:12px 16px;margin:12px 0}
+.crit{background:#fff5f5;border-color:#f3b4b4}
+.warnbox{background:#fffbeb;border-color:#f5d78e}
+.okbox{background:#f0faf2;border-color:#b7dfc0}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0 18px;table-layout:fixed}
+th,td{border:1px solid #d0d7de;padding:6px 8px;vertical-align:top;word-wrap:break-word;overflow-wrap:anywhere}
+th{background:#eef2f7;text-align:left}
+td.ok{background:#e6f6ea}
+td.bad{background:#fdeceb}
+td.warn{background:#fff8e6}
+.small{font-size:12px;color:#444}
+.tag{display:inline-block;background:#e8eef8;border-radius:4px;padding:1px 6px;margin:1px 2px;font-size:12px}
+.tag.r{background:#fde2e2}.tag.g{background:#def3e3}.tag.y{background:#fff1cc}
+ul,ol{margin:6px 0 8px 22px;padding:0}
+li{margin:3px 0}
+code{background:#f0f0f0;padding:1px 4px;border-radius:3px;font-size:12px}
+a{color:#1d5fbf;text-decoration:none}
+a:hover{text-decoration:underline}
+.kpi{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.kpi .card{flex:1;min-width:150px;background:#fff;border:1px solid #d0d7de;border-radius:8px;padding:10px 12px}
+.kpi .n{font-size:22px;font-weight:700;color:#1f3a66}
+.kpi .l{font-size:12px;color:#555}
+.p-card{border:1px solid #cfd8e6;border-left:6px solid #3b6cb7;border-radius:8px;padding:10px 16px;margin:14px 0;background:#fbfcff}
+.p-card h3{margin-top:4px}
+.lbl{font-weight:700;color:#1f3a66}
+svg text{font-family:-apple-system,"PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+.fig{border:1px solid #e1e6ee;border-radius:8px;padding:8px;margin:12px 0;background:#fff;text-align:center}
+.cap{font-size:12px;color:#555;text-align:center;margin-top:4px}
+</style>
+</head>
+<body>
+<div style="background:#fff8e6;border-bottom:2px solid #e6c35c;padding:10px 16px;font-size:14px;line-height:1.5">
+<strong>站点归档页</strong> · 原文作者：<b>Coco</b> · 日期：2026-12-10（Asia/Shanghai）· 本页为站点副本，<b>未改原文件</b>。
+心理/学习科学侧九条原理；神经机制当时标注为缺口。本轮神经侧补研见
+<a href="./neuro-ddx-memory-harness-2026-12-11.html">神经原理 → mNGS 记忆/Harness 迁移调研（2026-12-11）</a>
+· <a href="../index.html">返回站点首页</a>
+</div>
+
+<div class="wrap">
+
+<h1>人脑如何学习、积累经验来分辨 A 与 B 的相同点与不同点？</h1>
+<div class="meta">认知心理学 · 学习科学 · 知觉学习 · 类别学习 · 专家研究 · 临床推理 —— 专业文献与公开讨论调研，并对照 mNGS 对比式鉴别诊断（A vs B 经验笔记）项目<br>
+整理：Coco · 2026-12-10（北京时间）· 只做文献与公开讨论调研，未调用大模型 API 做实验，未改动任何项目文件</div>
+
+<!-- ============ 0 覆盖指标 ============ -->
+<h2>0. 覆盖指标（先看这里）</h2>
+<div class="box">
+<table>
+<colgroup><col style="width:18%"><col style="width:82%"></colgroup>
+<tr><th>项目</th><th>内容</th></tr>
+<tr><td>检索时间窗口</td><td>2026-12-10 晚间（北京时间）单次检索；文献本身覆盖 <b>1955–2026</b>（最早 Gibson &amp; Gibson 1955，最新 MedExpMem 2026 与 2026 年大模型经验记忆综述）</td></tr>
+<tr><td>搜索渠道 / 站点</td><td><b>专业</b>：Web 学术检索（返回 Wiley、APA PsycNet、PubMed/PMC、ERIC、Annual Reviews、ScienceDirect、Springer、Northwestern Gentner 实验室论文库、Stanford AAA Lab、UCLA Kellman 实验室、Indiana Goldstone 实验室、arXiv、MICCAI 等）；本地项目文件（交接文档、schema v2、badcase 笔记核查 analysis.json、MedExpMem 全文）。<br><b>公开讨论</b>：中文教学/科普站（Uedu、中国教育报、倚码千言、EDUC教育、SeekFlaw）、知乎专栏（搜索结果摘要）、即刻、搜狐访谈、医学期刊（国际神经病学神经外科学杂志）、丁香园帖子（搜索摘要）；英文 Reddit（r/medicalschoolanki、r/medicalschool）、Anki 学习博客。</td></tr>
+<tr><td>查询次数</td><td>Web 搜索约 <b>50</b> 次（以专业理论方向为主，公开讨论/中文舆论方向约 11 次）；网页全文抓取 4 次；本地项目文件读取 4 份</td></tr>
+<tr><td>结果数</td><td>搜索返回约 <b>280</b> 条结果（约 50 次 × 约 5–6 条）；去重后筛出 <b>专业文献约 50 篇</b>（其中 42 篇核实了作者/年份/核心主张并在文中引用或列入论文清单）；<b>公开讨论来源约 18 个</b>（其中 5 个读了全文，其余只看了搜索摘要）</td></tr>
+<tr><td>展示 TopN</td><td>正文归纳为 <b>9 条核心原理</b>；理论明细表 <b>28 条</b>；公开讨论表 <b>12 条</b>；优质论文清单 <b>25 篇</b>；11 条项目优化逐条映射</td></tr>
+<tr><td>已知缺口</td><td>① 未直接检索 CNKI / 万方 / PsycINFO 数据库本体，中文学术文献只通过普通网页检索覆盖，可能漏掉中文认知心理学论文；② 知乎、Reddit 部分帖子只拿到搜索摘要，没有逐条打开全文，帖子内容可能被搜索引擎概括失真；③ 微信公众号几乎没有被检索到，中文舆论覆盖偏弱；④ 神经机制部分只核实了 Shohamy &amp; Wagner 2008 一篇，对海马、多巴胺预测误差的神经证据没有系统展开；⑤ 所有“证据强度”是我根据研究类型（元分析 / 多项实验 / 单实验 / 理论框架）做的定性判断，没有重新做效应量统计；⑥ 任务候选里的 “Mettes 判别表” 只核实到 SAP 系统解题流程图，没有找到 “discriminative tables” 这个提法，正文未采用。</td></tr>
+</table>
+</div>
+
+<!-- ============ 1 结论 ============ -->
+<h2>1. 一句话结论</h2>
+<div class="box okbox">
+<p><b>有，而且理论很成体系。</b>认知科学里关于“人怎么学会分辨 A 和 B 的异同”的核心共识可以概括为：</p>
+<ol>
+<li><b>比较是一种结构对齐过程</b>：人先把 A、B 放进同一个结构里对齐，相同点（尤其是关系、机制上的相同点）是对齐的骨架；对齐之后，<b>挂在共同结构上的差异（可对齐差异）</b>才变得显眼。这是我们笔记里“相同点 / 不同点”两栏最直接的理论依据（Gentner 结构映射；Markman &amp; Gentner 可对齐差异）。</li>
+<li><b>比较促进抽象</b>：并排比较两个案例，比逐个学习更能抽出可迁移的图式（57 项实验元分析 d = 0.50）。</li>
+<li><b>辨别能力靠“分化”长出来</b>：经验让人能把原来看成一样的东西分开，并把注意力调到有诊断价值的维度上（Gibson 分化；Goldstone 知觉学习）。</li>
+<li><b>经验必须经过外部核对和检验才可靠</b>：反思若没有反馈校正，会巩固错误（Mamede 等：自由反思不如有提示/示范的反思）；已有的错误观念会抵抗纠正（McNeil &amp; Alibali）。</li>
+</ol>
+<p>对照我们的项目：schema v2 的“相同点 <code>shared_similarities</code> + 四通道双向不同点 <code>favor_A/favor_B</code> + 区分规则”结构，与认知科学的“对齐 → 可对齐差异 → 抽象规则”高度一致，<b>方向没问题</b>；问题出在<b>经验的质量控制</b>——采纳的 11 条笔记没有一条完全正确，而流程没有任何事实核查。认知科学和医学教育文献都提示：<b>“反思/总结”本身不保证正确，必须有外部反馈和核对</b>。这正是优化第 3、4、5 条要补的。</p>
+</div>
+
+<!-- ============ 2 原理总览 ============ -->
+<h2>2. 九条核心原理（总览）</h2>
+<table>
+<colgroup><col style="width:4%"><col style="width:20%"><col style="width:36%"><col style="width:12%"><col style="width:28%"></colgroup>
+<tr><th>#</th><th>原理（一句话）</th><th>机制</th><th>证据强度</th><th>代表文献</th></tr>
+<tr><td>P1</td><td><b>结构对齐：相同点是对齐骨架，可对齐差异才显眼</b></td><td>比较 A、B 时先建立对应关系；差异只有落在共同维度/共同关系上才容易被发现；相似的一对反而能列出更多差异</td><td>强（多项实验 + 计算模型）</td><td>Gentner 1983；Markman &amp; Gentner 1993a, 1993b；Gentner &amp; Markman 1997；Tversky 1977</td></tr>
+<tr><td>P2</td><td><b>比较促进抽象与迁移</b></td><td>并排比较两个案例 → 抽出共同的关系结构（图式）→ 迁移到新案例；比较后再给出原理效果更好；要有明确的比较目标</td><td>强（元分析）</td><td>Gick &amp; Holyoak 1983；Loewenstein 等 1999；Gentner 等 2003；Alfieri 等 2013</td></tr>
+<tr><td>P3</td><td><b>分化：经验让人能分开原来看起来一样的东西</b></td><td>知觉学习四种机制：注意加权（把注意放到相关维度）、分化（拆开原来混在一起的刺激）、单元化（把常共现的特征合成一个整体）、印记</td><td>强（知觉学习综述 + 训练研究）</td><td>Gibson &amp; Gibson 1955；Goldstone 1998；Kellman &amp; Garrigan 2009；Kellman &amp; Massey 2013</td></tr>
+<tr><td>P4</td><td><b>变易：要辨别某个方面，必须让这个方面变化、其他不变</b></td><td>四种变易模式：对比（X 与非 X）、分离（只变一个维度）、泛化（关键特征不变，其他变）、融合（多个关键方面同时变）</td><td>中（教育理论 + 课堂研究）</td><td>Marton &amp; Booth 1997；Marton &amp; Pang 2006</td></tr>
+<tr><td>P5</td><td><b>类别表征：原型（抽象中心）与样例（具体个案）并用，注意权重可学</b></td><td>人会从个案中抽象出原型；也保留具体样例按相似度判断；错误信号会调整各维度的注意权重；显式规则系统和内隐程序系统并存</td><td>强（经典实验 + 计算模型）</td><td>Posner &amp; Keele 1968；Medin &amp; Schaffer 1978；Nosofsky 1986；Kruschke 1992；Ashby &amp; Maddox 2005</td></tr>
+<tr><td>P6</td><td><b>错误驱动更新：只有“预期与结果不符”才推动修正</b></td><td>预测误差 ΔV = αβ(λ − V)；出错后给纠正性反馈（正确答是什么 + 为什么）能促进学习；高自信的错误反而更容易被纠正</td><td>强（联想学习 + 教育综述）</td><td>Rescorla &amp; Wagner 1972；Metcalfe 2017；VanLehn 1999</td></tr>
+<tr><td>P7</td><td><b>反思把经验变成可复用判据，但反思本身需要引导与核对</b></td><td>经验学习圈：具体经验 → 反思观察 → 抽象概念 → 主动实验；双环学习：质疑规则背后的假设；刻意练习：有目标、有反馈、可重做</td><td>中（框架 + 医学教育元分析）</td><td>Kolb 1984；Schön 1983；Argyris &amp; Schön 1978；Ericsson 等 1993；Mamede 等 2019 系统综述</td></tr>
+<tr><td>P8</td><td><b>临床鉴别：疾病脚本 + 定义性/鉴别性特征 + 双过程核对</b></td><td>专家把疾病知识组织成脚本（易感条件、病理、表现）；鉴别时只比较 2–3 个短名单，找“定义性特征”和“区分竞争性诊断的鉴别性特征”；快的模式识别与慢的分析互相校验</td><td>中到强（医学教育研究）</td><td>Schmidt 等 1990；Bowen 2006；Eva 2005；Croskerry 2009；Hatala 等 2003</td></tr>
+<tr><td>P9</td><td><b>交错对比凸显类间差异，集中学习凸显类内相同点</b></td><td>交错呈现不同类别 → 注意类别之间的差异；同类集中 → 注意类别内部的共同点；近距反例（与正例只差关键属性）帮助划清边界</td><td>中到强（实验）</td><td>Kornell &amp; Bjork 2008；Carvalho &amp; Goldstone 2014；Tennyson 等 1972</td></tr>
+</table>
+
+<div class="fig">
+<svg viewBox="0 0 1160 330" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="人脑通过比较学习分辨A与B的流程">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6cb7"/></marker>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect x="10" y="40" width="150" height="90" rx="8" fill="#e8eef8" stroke="#3b6cb7"/>
+  <text x="85" y="75" text-anchor="middle" font-size="16" font-weight="bold">案例 A</text>
+  <text x="85" y="100" text-anchor="middle" font-size="12">（如：真 P2）</text>
+  <rect x="10" y="170" width="150" height="90" rx="8" fill="#fdeee8" stroke="#d9734e"/>
+  <text x="85" y="205" text-anchor="middle" font-size="16" font-weight="bold">案例 B</text>
+  <text x="85" y="230" text-anchor="middle" font-size="12">（如：背景菌）</text>
+
+  <line x1="160" y1="85" x2="215" y2="130" stroke="#3b6cb7" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="160" y1="215" x2="215" y2="170" stroke="#3b6cb7" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="220" y="100" width="190" height="100" rx="8" fill="#fff" stroke="#3b6cb7" stroke-width="2"/>
+  <text x="315" y="132" text-anchor="middle" font-size="16" font-weight="bold">① 结构对齐</text>
+  <text x="315" y="156" text-anchor="middle" font-size="12">找到共同维度 / 共同关系</text>
+  <text x="315" y="176" text-anchor="middle" font-size="12">相同点 = 对齐骨架 (P1)</text>
+
+  <line x1="410" y1="150" x2="455" y2="150" stroke="#3b6cb7" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="460" y="100" width="200" height="100" rx="8" fill="#fff" stroke="#3b6cb7" stroke-width="2"/>
+  <text x="560" y="132" text-anchor="middle" font-size="16" font-weight="bold">② 凸显可对齐差异</text>
+  <text x="560" y="156" text-anchor="middle" font-size="12">挂在共同结构上的差异</text>
+  <text x="560" y="176" text-anchor="middle" font-size="12">注意加权到诊断维度 (P3)</text>
+
+  <line x1="660" y1="150" x2="705" y2="150" stroke="#3b6cb7" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="710" y="100" width="200" height="100" rx="8" fill="#fff" stroke="#3b6cb7" stroke-width="2"/>
+  <text x="810" y="132" text-anchor="middle" font-size="16" font-weight="bold">③ 抽象区分规则</text>
+  <text x="810" y="156" text-anchor="middle" font-size="12">从多对案例归纳图式</text>
+  <text x="810" y="176" text-anchor="middle" font-size="12">原型 + 样例 (P2, P5)</text>
+
+  <line x1="910" y1="150" x2="955" y2="150" stroke="#3b6cb7" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="960" y="100" width="190" height="100" rx="8" fill="#fff" stroke="#3b6cb7" stroke-width="2"/>
+  <text x="1055" y="132" text-anchor="middle" font-size="16" font-weight="bold">④ 用到新病例</text>
+  <text x="1055" y="156" text-anchor="middle" font-size="12">判断 / 预测</text>
+  <text x="1055" y="176" text-anchor="middle" font-size="12">→ 与金标准对照</text>
+
+  <path d="M1055,200 L1055,280 L315,280 L315,205" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr2)"/>
+  <rect x="560" y="258" width="330" height="46" rx="6" fill="#fff5f5" stroke="#c0392b"/>
+  <text x="725" y="278" text-anchor="middle" font-size="13" font-weight="bold" fill="#a5281b">⑤ 错误驱动更新 (P6) + 反思 (P7)</text>
+  <text x="725" y="296" text-anchor="middle" font-size="12" fill="#a5281b">预测误差 → 修正对齐方式 / 注意权重 / 规则</text>
+
+  <rect x="10" y="285" width="470" height="36" rx="6" fill="#fffbeb" stroke="#d6a93a"/>
+  <text x="245" y="308" text-anchor="middle" font-size="12">关键：⑤ 回来的“修正”必须经过外部核对，否则会把错误经验写进规则</text>
+</svg>
+<div class="cap">图 1　人脑通过比较学习分辨 A 与 B 的一般流程（综合 P1–P7）</div>
+</div>
+
+<!-- ============ 3 原理详解 ============ -->
+<h2>3. 九条原理详解</h2>
+
+<div class="p-card">
+<h3>P1　结构对齐：相同点是对齐的骨架，可对齐差异才显眼</h3>
+<p><b>核心主张。</b>Gentner（1983）的结构映射理论认为，比较两个事物时，人优先对齐的是<b>对象之间的关系</b>（因果、约束、角色），而不是孤立的表面属性；并且优先保留由高阶关系连成系统的那部分（系统性原理）。Markman &amp; Gentner（1993）进一步区分两类差异：</p>
+<ul>
+<li><b>可对齐差异（alignable differences）</b>：差异落在双方共同的维度上。经典例子：汽车和摩托车都有“轮子数”这个共同维度，差异是 4 个 vs 2 个。</li>
+<li><b>不可对齐差异（nonalignable differences）</b>：一方有、另一方根本没有对应维度的特征。例如汽车有安全带，摩托车没有“安全带”这个维度。</li>
+</ul>
+<p>实验发现：<b>相似的一对反而能列出更多差异</b>，因为相似对有更多共同结构，从而有更多可对齐差异（Markman &amp; Gentner 1993, <i>Splitting the Differences</i>）。Tversky（1977）的对比模型更早用公式表达了类似思想：相似度 = 共同特征的加权和 − 各自独有特征的加权和。</p>
+<p><b>对“A 与 B 异同”的含义。</b>“相同点”不是可有可无的铺垫：它决定了 A、B 在哪个共同坐标系里对齐，从而决定哪些“不同点”能被看见。如果笔记的相同点写的是表面巧合（比如“两者都在血样里检出”），对齐就没有落在机制上，后面的不同点也容易写成套话。</p>
+<p><b>证据强度：强。</b>多项行为实验 + 结构映射引擎（SME）计算模型。</p>
+<p class="small">出处：<a href="https://doi.org/10.1207/s15516709cog0702_3">Gentner 1983, Cognitive Science</a>；<a href="https://doi.org/10.1006/cogp.1993.1011">Markman &amp; Gentner 1993, Cognitive Psychology</a>；<a href="https://doi.org/10.1006/jmla.1993.1027">Markman &amp; Gentner 1993, JML “Splitting the Differences”</a>；<a href="https://doi.org/10.1037//0003-066x.52.1.45">Gentner &amp; Markman 1997, American Psychologist</a>；<a href="https://doi.org/10.1037/0033-295x.84.4.327">Tversky 1977, Psychological Review</a></p>
+</div>
+
+<div class="p-card">
+<h3>P2　比较促进抽象与迁移：两个案例胜过一个</h3>
+<p><b>核心主张。</b>Gick &amp; Holyoak（1983）发现，只给一个类比故事，人很少能抽出有用的图式；给两个类比故事并让人描述它们的相似之处，很多人会自发归纳出一般图式，图式质量越高，迁移越好。Loewenstein、Thompson &amp; Gentner（1999）在谈判案例中发现，<b>两个案例并排比较</b>的研究生，在之后的面对面谈判中使用所学策略的比例几乎是<b>逐个学习</b>组的三倍。Gentner、Loewenstein &amp; Thompson（2003）把这称为“类比编码”（analogical encoding）。</p>
+<p><b>元分析。</b>Alfieri、Nokes-Malach &amp; Schunn（2013）汇总 57 项实验、336 个检验：案例比较优于逐个学习、单案例、传统教学等，d = 0.50（95% CI [0.44, 0.56]）。四个可靠的调节变量：<b>比较目标</b>（让学习者找相同点时效果更好）、<b>原理的呈现</b>（比较之后再给出原理更好）、内容类型、比较与测试之间的间隔。</p>
+<p><b>边界条件。</b>Rittle-Johnson 等（2009）发现，<b>先验知识不足的新手</b>不一定从“比较不同解法”中受益，有时逐个学习更好；Richland、Stigler &amp; Holyoak（2012）发现教师常用比较，但常常缺少让学生看见对应关系的支持（并排可见、空间对齐、手势指向对应元素等），比较的机会就被浪费了。</p>
+<p><b>对项目的含义。</b>A vs B 成对笔记的设计本身有坚实的学习科学依据；但“有比较”不等于“比较有效”——需要<b>明确比较目标</b>、<b>让对应元素对齐可见</b>，以及<b>比较后有正确的原理/统计可校准</b>。</p>
+<p><b>证据强度：强（元分析）。</b></p>
+<p class="small">出处：<a href="https://doi.org/10.1016/0010-0285(83)90002-6">Gick &amp; Holyoak 1983, Cognitive Psychology</a>；<a href="https://link.springer.com/article/10.3758/BF03212967">Loewenstein 等 1999, Psychonomic Bulletin &amp; Review</a>；<a href="https://doi.org/10.1037/0022-0663.95.2.393">Gentner 等 2003, Journal of Educational Psychology</a>；<a href="https://doi.org/10.1080/00461520.2013.775712">Alfieri 等 2013, Educational Psychologist</a>；<a href="https://doi.org/10.1037/a0016026">Rittle-Johnson 等 2009, JEP</a>；<a href="https://doi.org/10.1080/00461520.2012.667065">Richland 等 2012, Educational Psychologist</a></p>
+</div>
+
+<div class="p-card">
+<h3>P3　分化：经验让人能分开原来看起来一样的东西</h3>
+<p><b>核心主张。</b>Gibson &amp; Gibson（1955）提出知觉学习是<b>分化</b>（differentiation）而非“丰富”（enrichment）：学习不是往刺激上添加记忆或推理，而是变得更能分辨环境中的变量——原来看成一样的两个东西，后来能看出不同。Goldstone（1998）总结了知觉学习的四种机制：</p>
+<ul>
+<li><b>注意加权</b>：增加对任务相关维度的注意，减少对无关维度的注意；</li>
+<li><b>分化</b>：把原来混在一起、分不开的刺激或维度拆开；</li>
+<li><b>单元化</b>：把经常一起出现的多个部分合成一个整体来识别；</li>
+<li><b>刺激印记</b>：形成对特定刺激的专门检测器。</li>
+</ul>
+<p>Kellman &amp; Garrigan（2009）、Kellman &amp; Massey（2013）把知觉学习推广到专业能力：专家（棋手、放射科医生、飞行员）能快速看出新手看不出的结构；知觉学习模块用大量短小、多样的分类练习加反馈，训练这种辨别和结构提取。</p>
+<p><b>对项目的含义。</b>专家与新手的差别之一是<b>注意放在哪些维度上</b>。我们的笔记应当说明“看哪个通道的哪个指标”（SMRN/NC 比值、菌类型、近窗炎症），而不是笼统地说“结合临床”。阴性轴把弱 P2 整例压掉，相当于<b>没有分化</b>：把“真 P2”和“背景菌”当成一类处理。</p>
+<p><b>证据强度：强。</b></p>
+<p class="small">出处：<a href="https://doi.org/10.1037/h0048826">Gibson &amp; Gibson 1955, Psychological Review</a>；<a href="https://www.annualreviews.org/content/journals/10.1146/annurev.psych.49.1.585">Goldstone 1998, Annual Review of Psychology</a>；<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6198797/">Kellman &amp; Garrigan 2009, Physics of Life Reviews</a>；<a href="https://doi.org/10.1016/b978-0-12-407237-4.00004-9">Kellman &amp; Massey 2013</a></p>
+</div>
+
+<div class="p-card">
+<h3>P4　变易理论：要辨别某个方面，必须让这个方面变化、其他保持不变</h3>
+<p><b>核心主张。</b>Marton 的变易理论（源自现象学教育学）认为，学习就是<b>辨别</b>学习对象的关键方面；要辨别一个方面，必须经历这个方面的<b>变化</b>，而其他方面保持<b>不变</b>。四种变易模式：</p>
+<ul>
+<li><b>对比（contrast）</b>：呈现 X 与非 X，让人知道“X 是什么”；</li>
+<li><b>分离（separation）</b>：只让一个维度变化，其他不变，把这个维度从整体中分离出来；</li>
+<li><b>泛化（generalization）</b>：关键特征保持不变，其他方面变化，从而概括出关键特征；</li>
+<li><b>融合（fusion）</b>：多个关键方面同时变化，理解它们之间的关系。</li>
+</ul>
+<p>中文教育界对变易理论有较多介绍（如中国教育报《如何促进学生学习——变易理论与中国式教学》），强调“变与不变”的设计，也提醒教师预设的变易、实际实施、学生真正学到的可能不一致。</p>
+<p><b>对项目的含义。</b>“分离”对应<b>控制变量的配对</b>：构造“其他都相似、只有一个指标不同”的 A/B 病例对，才能判断这个指标是否真的有区分力。“融合”对应<b>交互规则</b>（如 SMRN/NC × 近窗炎症）。</p>
+<p><b>证据强度：中。</b>主要是教育理论与课堂研究。</p>
+<p class="small">出处：<a href="https://doi.org/10.1207/s15327809jls1502_2">Marton &amp; Pang, On Some Necessary Conditions of Learning, JLS 2006</a>；<a href="http://www.jyb.cn/education/jiaoxue/201004/t20100402_350953_1.html">中国教育报：变易理论与中国式教学</a></p>
+</div>
+
+<div class="p-card">
+<h3>P5　类别表征：原型与样例并用，注意权重可被错误信号调整</h3>
+<p><b>核心主张。</b></p>
+<ul>
+<li><b>原型理论</b>：Posner &amp; Keele（1968）让人学习由未见过的“原型”扭曲出来的点阵图，之后原型本身比其他新图更容易被识别，说明人会从样例中抽象出类别中心；训练样例越多样，对高度扭曲的新实例分类越好。</li>
+<li><b>样例理论</b>：Medin &amp; Schaffer（1978）情境理论、Nosofsky（1986）广义情境模型（GCM）认为，分类判断来自与记忆中具体样例的相似度，相似度按维度加权，权重可以由注意调节。</li>
+<li><b>错误驱动的注意学习</b>：Kruschke（1992）ALCOVE 把样例表征和误差驱动的梯度下降结合，错误信号会提高诊断性维度的注意权重、降低无关维度的权重。</li>
+<li><b>多系统</b>：Ashby &amp; Maddox（2005）提出类别学习有多个系统：基于规则的显式系统（依赖工作记忆）和内隐的程序系统。</li>
+<li><b>理论知识</b>：Murphy &amp; Medin（1985）指出，类别的“凝聚性”不只来自特征相似，还来自背景理论和因果解释；Rehder &amp; Ross（2001）表明先验知识能把表面不相似的特征连成一个连贯类别。</li>
+</ul>
+<p><b>对项目的含义。</b>经验笔记可以同时有两种形式：<b>统计骨架</b>（相当于“原型/分布”：各类别的中位数、分位数）+ <b>代表病例</b>（相当于“样例”）。先验领域知识（NC = 阴性对照、菌的致病性）决定哪些特征该被连在一起解释——这也是笔记术语出错的地方。</p>
+<p><b>证据强度：强。</b></p>
+<p class="small">出处：<a href="https://doi.org/10.1037/h0025953">Posner &amp; Keele 1968, JEP</a>；<a href="https://doi.org/10.1037//0033-295x.85.3.207">Medin &amp; Schaffer 1978, Psychological Review</a>；<a href="https://doi.org/10.1037//0096-3445.115.1.39">Nosofsky 1986, JEP:General</a>；<a href="https://doi.org/10.1037/0033-295x.99.1.22">Kruschke 1992, Psychological Review</a>；<a href="https://www.annualreviews.org/content/journals/10.1146/annurev.psych.56.091103.070217">Ashby &amp; Maddox 2005, Annual Review of Psychology</a>；<a href="https://doi.org/10.1037//0033-295x.92.3.289">Murphy &amp; Medin 1985, Psychological Review</a></p>
+</div>
+
+<div class="p-card">
+<h3>P6　错误驱动更新：只有“预期与结果不符”才推动修正</h3>
+<p><b>核心主张。</b>Rescorla &amp; Wagner（1972）的联想学习模型：联结强度的变化 ΔV = αβ(λ − V)，其中 (λ − V) 是<b>预测误差</b>——结果超出预期时加强，预期落空时减弱；完全符合预期的结果几乎不带来学习。Metcalfe（2017）综述“从错误中学习”：先产生错误、再得到<b>纠正性反馈</b>（告知正确答案并解释为什么）能促进记忆和学习；<b>高自信的错误特别容易被纠正</b>（hypercorrection）。VanLehn（1999）的“僵局驱动学习”认为，学习者在卡住（无法继续）时才会尝试学习新规则，但实际观察到的学习事件比理论上少、推理也更浅。</p>
+<p><b>对项目的含义。</b>错误驱动是我们 Phase I 的出发点（从折外错例生成笔记），与此一致。但关键在<b>纠正性反馈的质量</b>：如果“纠正”来自大模型自己的润色，没有拿训练集统计和术语表核对，那么错误可能被当成经验写进去。项目里结核那条笔记方向写反，就是一个例子。</p>
+<p><b>证据强度：强。</b></p>
+<p class="small">出处：<a href="https://bpb-us-w2.wpmucdn.com/about.illinoisstate.edu/dist/6/45/files/2021/01/RescorlaWagner.1972.pdf">Rescorla &amp; Wagner 1972（原文 PDF）</a>；<a href="https://doi.org/10.1146/annurev-psych-010416-044022">Metcalfe 2017, Annual Review of Psychology</a>；<a href="https://doi.org/10.1207/s15327809jls0801_3">VanLehn 1999, JLS</a></p>
+</div>
+
+<div class="p-card">
+<h3>P7　反思把经验变成可复用判据，但反思本身需要引导与核对</h3>
+<p><b>核心主张。</b>Kolb（1984）经验学习圈：具体经验 → 反思观察 → 抽象概念化 → 主动实验，循环往复。Schön（1983）反思实践者：在行动中遇到意外时反思、重构问题。Argyris &amp; Schön（1978）区分<b>单环学习</b>（在原有规则内纠正错误）和<b>双环学习</b>（质疑规则背后的假设）。Ericsson 等（1993）刻意练习：针对弱点的结构化练习、即时反馈、反复改进，而不是单纯积累年限。</p>
+<p><b>医学教育证据。</b>Mamede 等的反思策略系统综述与元分析（Medical Teacher 2019）显示，引导式反思能改善诊断决策（效应量 0.38，95% CI [0.23, 0.52]）；有提示（cued）或有示范（modelled）的反思优于<b>自由反思</b>。也就是说，<b>“让模型自己总结经验”如果不加引导和核对，质量不可靠</b>。</p>
+<p><b>对项目的含义。</b>Phase II 相当于“带笔记复诊”，但采纳标准只看翻转统计，且两条笔记被代码强制采纳；这相当于“自由反思 + 只看结果”，缺少对反思内容本身的核对。</p>
+<p><b>证据强度：中。</b></p>
+<p class="small">出处：<a href="https://astec.arizona.edu/sites/default/files/2024-08/Kolb_ProcessOfExperientialLearning.pdf">Kolb 1984</a>；<a href="https://studenthublive.open.ac.uk/sites/studenthublive.open.ac.uk/files/reflective%20practitioner%20-%20schon.pdf">Schön 1983</a>；<a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2F0033-295X.100.3.363">Ericsson 等 1993, Psychological Review</a>；<a href="https://www.tandfonline.com/doi/full/10.1080/0142159X.2018.1497786">Mamede 等反思策略系统综述, Medical Teacher</a></p>
+</div>
+
+<div class="p-card">
+<h3>P8　临床鉴别：疾病脚本 + 定义性/鉴别性特征 + 双过程核对</h3>
+<p><b>核心主张。</b></p>
+<ul>
+<li><b>疾病脚本（illness scripts）</b>：Schmidt、Norman &amp; Boshuizen（1990）提出，医学专家把病理生理知识“封装”成疾病脚本，脚本包含易感条件、病理、临床表现；经验让脚本被大量真实病例实例化。</li>
+<li><b>定义性特征 vs 鉴别性特征</b>：Bowen（2006, NEJM）建议不要列很长的鉴别清单，而是比较 2–3 个短名单；<b>定义性特征</b>是某诊断的典型表现，<b>鉴别性特征</b>是能把竞争性诊断区分开的表现（例：痛风多为突发、剧烈、单关节、反复发作；感染多为单次发作、发热、全身症状）。</li>
+<li><b>双过程</b>：Croskerry（2009）、Eva（2005）认为，典型表现触发快速的模式识别（系统 1），不典型或模糊时启动慢速分析（系统 2）来核对；两者灵活切换，加上元认知监控。</li>
+<li><b>混合练习</b>：Hatala、Brooks &amp; Norman（2003）发现，心电图诊断训练中，<b>混合不同诊断类别</b>的练习比同类集中练习的即时诊断准确率更高（约 46–47% vs 30%）。</li>
+<li><b>脚本一致性</b>：Charlin 等（2000）脚本一致性测验，用“新信息如何改变假设可能性”来衡量临床推理与专家小组的一致程度。</li>
+</ul>
+<p><b>对项目的含义。</b>我们的 A vs B 笔记就是“短名单里的一对”，应显式区分“两边共同的表现（为何易混）”与“鉴别性特征（favor_A / favor_B）”。双过程对应“E1 证据模型（快、稳定）+ 大模型鉴别（慢、分析）”的组合，以及第 2 条“不许比 E1 更差”的保护。</p>
+<p><b>证据强度：中到强。</b></p>
+<p class="small">出处：<a href="https://journals.lww.com/academicmedicine/abstract/1990/10000/a_cognitive_perspective_on_medical_expertise_.1.aspx">Schmidt 等 1990, Academic Medicine</a>；<a href="https://www.nejm.org/doi/full/10.1056/nejmra054782">Bowen 2006, NEJM</a>；<a href="https://asmepublications.onlinelibrary.wiley.com/doi/10.1111/j.1365-2929.2004.01972.x">Eva 2005, Medical Education</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/19638766/">Croskerry 2009, Academic Medicine</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/12652166/">Hatala 等 2003, Advances in Health Sciences Education</a>；<a href="https://doi.org/10.1207/s15328015tlm1204_5">Charlin 等 2000, Teaching and Learning in Medicine</a></p>
+</div>
+
+<div class="p-card">
+<h3>P9　交错对比凸显类间差异，集中学习凸显类内相同点；近距反例划清边界</h3>
+<p><b>核心主张。</b>Kornell &amp; Bjork（2008）发现，交错呈现不同画家的作品比按画家集中呈现更能学会辨认画风，尽管学习者自己觉得集中更好。Carvalho &amp; Goldstone（2014）进一步说明：<b>集中学习有利于发现类别内部的共同点</b>（尤其当类内相似度低时）；<b>交错学习有利于发现类别之间的差异</b>（尤其当类间相似度高、容易混淆时）。Tennyson、Woolley &amp; Merrill（1972）的概念教学研究：与正例配对的<b>近距反例</b>——与正例共享无关属性、只在关键属性上不同——能减少过度泛化和不足泛化。</p>
+<p><b>对项目的含义。</b>构造训练用的 A/B 病例对时：要学“真 P2 vs 背景菌”的<b>差异</b>，应把两类<b>交错配对</b>；要总结“真 P2 共有什么特征”，可以同类集中统计。挑选配对时优先选<b>近距反例</b>（表面很像、标签不同的病例对），这与 schema v2 的出发点“看起来相似但一声标注不同”一致。</p>
+<p><b>证据强度：中到强。</b></p>
+<p class="small">出处：<a href="https://journals.sagepub.com/doi/10.1111/j.1467-9280.2008.02127.x">Kornell &amp; Bjork 2008, Psychological Science</a>；<a href="https://doi.org/10.3758/s13421-013-0371-0">Carvalho &amp; Goldstone 2014, Memory &amp; Cognition</a>；<a href="https://doi.org/10.1037/h0032368">Tennyson 等 1972, Journal of Educational Psychology</a></p>
+</div>
+
+<!-- ============ 4 理论明细 ============ -->
+<h2>4. 专业文献明细表（已核实作者、年份、核心主张）</h2>
+<table>
+<colgroup><col style="width:4%"><col style="width:24%"><col style="width:12%"><col style="width:40%"><col style="width:8%"><col style="width:12%"></colgroup>
+<tr><th>#</th><th>文献</th><th>领域</th><th>核心主张（与 A/B 异同相关）</th><th>对应原理</th><th>链接</th></tr>
+<tr><td>1</td><td>Gibson &amp; Gibson (1955). Perceptual learning: Differentiation or enrichment? <i>Psychological Review</i></td><td>知觉学习</td><td>知觉学习是分化：变得更能分辨刺激变量，而不是给刺激添加记忆/推理</td><td>P3</td><td><a href="https://doi.org/10.1037/h0048826">doi</a></td></tr>
+<tr><td>2</td><td>Posner &amp; Keele (1968). On the genesis of abstract ideas. <i>JEP</i></td><td>类别学习</td><td>人能从扭曲样例中抽象出原型；训练多样性帮助迁移</td><td>P5</td><td><a href="https://doi.org/10.1037/h0025953">doi</a></td></tr>
+<tr><td>3</td><td>Rescorla &amp; Wagner (1972). A theory of Pavlovian conditioning</td><td>联想学习</td><td>预测误差驱动联结强度更新</td><td>P6</td><td><a href="https://bpb-us-w2.wpmucdn.com/about.illinoisstate.edu/dist/6/45/files/2021/01/RescorlaWagner.1972.pdf">原文 PDF</a></td></tr>
+<tr><td>4</td><td>Tennyson, Woolley &amp; Merrill (1972). Exemplar and nonexampler variables… <i>JEP</i></td><td>概念教学</td><td>正例配近距反例，减少过度/不足泛化</td><td>P9</td><td><a href="https://doi.org/10.1037/h0032368">doi</a></td></tr>
+<tr><td>5</td><td>Chase &amp; Simon (1973). Perception in chess. <i>Cognitive Psychology</i></td><td>专家研究</td><td>专家把棋局编码为更大的、基于关系的组块；随机棋局无优势</td><td>P3, P8</td><td><a href="https://doi.org/10.1016/0010-0285(73)90004-2">doi</a></td></tr>
+<tr><td>6</td><td>Tversky (1977). Features of similarity. <i>Psychological Review</i></td><td>相似性</td><td>相似度 = 共同特征 − 各自独有特征（加权）</td><td>P1</td><td><a href="https://doi.org/10.1037/0033-295x.84.4.327">doi</a></td></tr>
+<tr><td>7</td><td>Medin &amp; Schaffer (1978). Context theory of classification learning. <i>Psychological Review</i></td><td>类别学习</td><td>分类来自与储存样例的相似度</td><td>P5</td><td><a href="https://doi.org/10.1037//0033-295x.85.3.207">doi</a></td></tr>
+<tr><td>8</td><td>Chi, Feltovich &amp; Glaser (1981). Categorization and representation of physics problems by experts and novices. <i>Cognitive Science</i></td><td>专家研究</td><td>专家按深层原理分类，新手按表面特征分类</td><td>P1, P8</td><td><a href="https://doi.org/10.1207/s15516709cog0502_2">doi</a></td></tr>
+<tr><td>9</td><td>Gentner (1983). Structure-mapping: A theoretical framework for analogy. <i>Cognitive Science</i></td><td>类比</td><td>映射关系而非属性；系统性原理</td><td>P1</td><td><a href="https://doi.org/10.1207/s15516709cog0702_3">doi</a></td></tr>
+<tr><td>10</td><td>Gick &amp; Holyoak (1983). Schema induction and analogical transfer. <i>Cognitive Psychology</i></td><td>图式归纳</td><td>比较两个类比故事比一个更能归纳出图式</td><td>P2</td><td><a href="https://doi.org/10.1016/0010-0285(83)90002-6">doi</a></td></tr>
+<tr><td>11</td><td>Murphy &amp; Medin (1985). The role of theories in conceptual coherence. <i>Psychological Review</i></td><td>概念</td><td>类别凝聚性来自背景理论和因果解释</td><td>P5</td><td><a href="https://doi.org/10.1037//0033-295x.92.3.289">doi</a></td></tr>
+<tr><td>12</td><td>Nosofsky (1986). Attention, similarity, and the identification-categorization relationship. <i>JEP:General</i></td><td>类别学习</td><td>GCM：相似度按维度注意加权</td><td>P5</td><td><a href="https://doi.org/10.1037//0096-3445.115.1.39">doi</a></td></tr>
+<tr><td>13</td><td>Schmidt, Norman &amp; Boshuizen (1990). A cognitive perspective on medical expertise. <i>Academic Medicine</i></td><td>临床推理</td><td>知识封装与疾病脚本形成；MedExpMem 引用此文</td><td>P8</td><td><a href="https://journals.lww.com/academicmedicine/abstract/1990/10000/a_cognitive_perspective_on_medical_expertise_.1.aspx">lww</a></td></tr>
+<tr><td>14</td><td>Kruschke (1992). ALCOVE. <i>Psychological Review</i></td><td>类别学习模型</td><td>误差驱动调整维度注意权重</td><td>P5, P6</td><td><a href="https://doi.org/10.1037/0033-295x.99.1.22">doi</a></td></tr>
+<tr><td>15</td><td>Markman &amp; Gentner (1993). Structural alignment during similarity comparisons. <i>Cognitive Psychology</i></td><td>相似性</td><td>比较是结构对齐，偏好关系对应</td><td>P1</td><td><a href="https://doi.org/10.1006/cogp.1993.1011">doi</a></td></tr>
+<tr><td>16</td><td>Markman &amp; Gentner (1993). Splitting the differences. <i>JML</i></td><td>相似性</td><td>可对齐差异更易发现；相似对能列出更多差异</td><td>P1</td><td><a href="https://doi.org/10.1006/jmla.1993.1027">doi</a></td></tr>
+<tr><td>17</td><td>Ericsson, Krampe &amp; Tesch-Römer (1993). The role of deliberate practice… <i>Psychological Review</i></td><td>专家研究</td><td>刻意练习：有目标、有反馈、可改进</td><td>P7</td><td><a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2F0033-295X.100.3.363">PsycNet</a></td></tr>
+<tr><td>18</td><td>Smith, diSessa &amp; Roschelle (1994). Misconceptions reconceived. <i>JLS</i></td><td>概念转变</td><td>错误观念是可被细化重组的先前知识，不是简单替换</td><td>P7（反思需核对）</td><td><a href="https://doi.org/10.1207/s15327809jls0302_1">doi</a></td></tr>
+<tr><td>19</td><td>Kotovsky &amp; Gentner (1996). Comparison and categorization in the development of relational similarity. <i>Child Development</i></td><td>发展</td><td>渐进对齐：先比较具体相似的例子，再迁移到抽象关系</td><td>P2</td><td><a href="https://doi.org/10.1111/j.1467-8624.1996.tb01889.x">doi</a></td></tr>
+<tr><td>20</td><td>Gentner &amp; Markman (1997). Structure mapping in analogy and similarity. <i>American Psychologist</i></td><td>类比/相似性</td><td>比较凸显连贯的关系共同点及对应差异</td><td>P1</td><td><a href="https://doi.org/10.1037//0003-066x.52.1.45">doi</a></td></tr>
+<tr><td>21</td><td>Goldstone (1998). Perceptual learning. <i>Annual Review of Psychology</i></td><td>知觉学习</td><td>四种机制：注意加权、印记、分化、单元化</td><td>P3</td><td><a href="https://www.annualreviews.org/content/journals/10.1146/annurev.psych.49.1.585">Annual Reviews</a></td></tr>
+<tr><td>22</td><td>Schwartz &amp; Bransford (1998). A time for telling. <i>Cognition and Instruction</i></td><td>学习科学</td><td>先分析对比案例，再听讲解，预测更准；对比案例建立分化的先验知识</td><td>P2, P4</td><td><a href="https://eric.ed.gov/?id=EJ582423">ERIC</a></td></tr>
+<tr><td>23</td><td>Loewenstein, Thompson &amp; Gentner (1999). Analogical encoding facilitates knowledge transfer in negotiation. <i>PBR</i></td><td>类比编码</td><td>并排比较两个案例促进抽象和迁移</td><td>P2</td><td><a href="https://link.springer.com/article/10.3758/BF03212967">Springer</a></td></tr>
+<tr><td>24</td><td>Bowen (2006). Educational strategies to promote clinical diagnostic reasoning. <i>NEJM</i></td><td>临床推理</td><td>短名单比较；定义性特征 vs 鉴别性特征</td><td>P8</td><td><a href="https://www.nejm.org/doi/full/10.1056/nejmra054782">NEJM</a></td></tr>
+<tr><td>25</td><td>Kornell &amp; Bjork (2008). Learning concepts and categories: Is spacing the “enemy of induction”? <i>Psychological Science</i></td><td>类别学习</td><td>交错优于集中（辨认画风）</td><td>P9</td><td><a href="https://journals.sagepub.com/doi/10.1111/j.1467-9280.2008.02127.x">Sage</a></td></tr>
+<tr><td>26</td><td>Shohamy &amp; Wagner (2008). Integrating memories in the human brain. <i>Neuron</i></td><td>神经科学</td><td>海马–中脑在编码重叠事件时协同活动，预测之后的概括能力</td><td>P2（神经层面）</td><td><a href="https://www.cell.com/neuron/fulltext/S0896-6273(08)00805-2">Cell</a></td></tr>
+<tr><td>27</td><td>Alfieri, Nokes-Malach &amp; Schunn (2013). Learning through case comparisons: A meta-analytic review. <i>Educational Psychologist</i></td><td>元分析</td><td>案例比较 d = 0.50；调节：比较目标、原理呈现、内容、测试间隔</td><td>P2</td><td><a href="https://doi.org/10.1080/00461520.2013.775712">doi</a></td></tr>
+<tr><td>28</td><td>Metcalfe (2017). Learning from errors. <i>Annual Review of Psychology</i></td><td>错误学习</td><td>出错 + 纠正性反馈促进学习；高自信错误易纠正</td><td>P6</td><td><a href="https://doi.org/10.1146/annurev-psych-010416-044022">doi</a></td></tr>
+</table>
+<p class="small">另有已核实但未列入上表的：Carvalho &amp; Goldstone 2014（交错/集中）、Hatala 等 2003（混合 ECG 练习）、Eva 2005 与 Croskerry 2009（双过程）、Charlin 等 2000（脚本一致性）、Kolb 1984、Schön 1983、VanLehn 1999、McNeil &amp; Alibali 2005、Ashby &amp; Maddox 2005、Richland 等 2012、Rittle-Johnson 等 2007/2009、Marton 变易理论、Kellman &amp; Garrigan 2009、MedExpMem 2026。</p>
+
+<!-- ============ 5 舆论 ============ -->
+<h2>5. 公开讨论 / 舆论：大家怎么说“对比学习、辨别异同、从错误中总结经验”</h2>
+<p>区分标准：<b>真经验</b> = 有明确方法、可检验、或引用了研究；<b>软广/泛泛</b> = 推销工具或平台、只有口号。</p>
+<table>
+<colgroup><col style="width:4%"><col style="width:22%"><col style="width:10%"><col style="width:42%"><col style="width:22%"></colgroup>
+<tr><th>#</th><th>来源</th><th>语言</th><th>主要观点</th><th>判断</th></tr>
+<tr><td>1</td><td><a href="https://uedu.tw/emi/articles/analogical-comparison">Uedu：類比與對比——兩個案例勝過一個</a></td><td>中文（繁）</td><td>引用 Alfieri 2013 元分析 d = 0.50 和 Gentner 等 2003；建议成对选材“同构不同皮”、并排呈现、明确下达比较指令、要求写出共同结构、比较后再给原理、用第三个新案例检验迁移；提醒表面相似度过高时学生只比对表面特征</td><td><span class="tag g">真经验（有研究依据）</span>，但文末推广自家平台，<span class="tag y">带软广成分</span></td></tr>
+<tr><td>2</td><td><a href="https://www.reddit.com/r/medicalschoolanki/comments/1g2wt2z/anking_deck_needs_more_comparecontrast_cards/">Reddit r/medicalschoolanki：AnKing 卡组需要更多对比卡</a></td><td>英文</td><td>抱怨分开的填空卡无法帮助区分两个相似疾病（骨软化 vs 骨质疏松的碱性磷酸酶）；主张把易混的一对放在同一张卡上并排比较；理由是选择题和临床鉴别都是在相似选项中选最合适的</td><td><span class="tag g">真经验（学习者自述）</span>，无实验数据</td></tr>
+<tr><td>3</td><td><a href="https://html.rhhz.net/GJSJBX/2019-1-83.htm">汪敬业、汪凯（2019）：论临床经验的总结和积累——深入探究某些特殊病例的重要性</a></td><td>中文</td><td>深入剖析特殊/疑难病例：追踪病情演变，用“罗列法”列出有类似表现的所有疾病，以及“该疾病不会出现的某种异常”，即诊断要点中符合与不符合的要素；反复鉴别，理解每个疾病的差异，做到举一反三</td><td><span class="tag g">真经验（临床医生论述，期刊文章）</span></td></tr>
+<tr><td>4</td><td><a href="https://codethousand.cn/docs/selfdevelop/cognition/thinking/criticalthinking/review">倚码千言：复盘——把一次经历变成一条判据</a></td><td>中文</td><td>判断力来自“写下预期 → 等结果 → 对账”；复盘要对照当时写下的记录，不对照现在的记忆；要复盘的是判据而不只是结论；把运气和判断质量分开记</td><td><span class="tag g">真经验（方法具体）</span>，非学术</td></tr>
+<tr><td>5</td><td><a href="http://www.jyb.cn/education/jiaoxue/201004/t20100402_350953_1.html">中国教育报：如何促进学生学习——变易理论与中国式教学</a></td><td>中文</td><td>通过“变与不变”辨别关键特征；对比用来辨异，类合（泛化）用来概括</td><td><span class="tag g">科普/教研（介绍学术理论）</span></td></tr>
+<tr><td>6</td><td>EDUC教育 / SeekFlaw：易混概念怎么区分——对比维度、边界例子、错配测试</td><td>中文</td><td>把反复弄混的概念成组，翻错题找错在哪，列对比表只写真正分叉的维度；为差异配最小例子；错题记录“我用了什么错误规则”，补反例，隔天重做</td><td><span class="tag y">学习方法站，搜索摘要，未读全文</span></td></tr>
+<tr><td>7</td><td>知乎专栏：学霸高效学习法——错题本</td><td>中文</td><td>错题本：记录错误、分析原因、定期重做</td><td><span class="tag y">泛泛，搜索摘要</span></td></tr>
+<tr><td>8</td><td>知乎专栏：《刻意练习》读书笔记</td><td>中文</td><td>刻意练习四步骤：目标、专注、反馈、走出舒适区</td><td><span class="tag y">读书笔记，二手</span></td></tr>
+<tr><td>9</td><td>即刻：翻到一篇关于“知识迁移”的老论文（Gentner）</td><td>中文</td><td>类比不是“长得像”，而是关系结构映射</td><td><span class="tag y">社交平台短帖，搜索摘要</span></td></tr>
+<tr><td>10</td><td><a href="https://www.sohu.com/a/477825397_121156425">搜狐：对话《AI 3.0》作者梅兰妮·米切尔</a></td><td>中文</td><td>抽象与类比是人类思维核心；抽象是从具体中抽取共同结构，类比把该结构迁移到别处</td><td><span class="tag g">科普访谈（学者观点）</span></td></tr>
+<tr><td>11</td><td>丁香园帖子：【专题讨论】我们为什么会误诊</td><td>中文</td><td>误诊原因讨论：锚定、忽视关键体征、过度依赖检查等；病例复盘列出相似病例的支持点与排除点</td><td><span class="tag y">论坛讨论，搜索摘要</span></td></tr>
+<tr><td>12</td><td>ACP 教学资料 Web Extras：Teaching Differential Diagnosis</td><td>英文</td><td>成组对比 2–3 个表现重叠的疾病，先列共同表现，再列鉴别点（例：ST 段抬高局灶性支持急性冠脉综合征，广泛性支持心包炎）</td><td><span class="tag g">医学教育资料</span></td></tr>
+</table>
+
+<h3>公开讨论的共性（归纳）</h3>
+<ul>
+<li><b>并排比分开好</b>：无论是医学生的 Anki 对比卡，还是教学网站的“两案例并排”，都强调把易混的一对放到一起看。</li>
+<li><b>相同点先列、不同点只写分叉维度</b>：临床复盘的“罗列法”和对比表做法，都是先找共同表现，再找真正区分的点。</li>
+<li><b>从错题/错例出发</b>：错题本、病例复盘、决策对账，都把错误当作经验来源。</li>
+<li><b>强调记录与对账</b>：“对照当时写下的字，不对照现在的记忆”，与项目里“数字由程序从训练集算、不能由大模型凭记忆写”的思路一致。</li>
+<li><b>缺口</b>：公开讨论几乎都停留在“怎么做对比”，很少讨论“对比总结出来的结论本身对不对、怎么核查”。这恰好是我们项目暴露的问题。</li>
+</ul>
+
+<!-- ============ 6 项目现状 ============ -->
+<h2>6. 项目现状回顾（用于对照）</h2>
+<div class="box">
+<p>来源：交接文档 <code>v3优化_交接/交接文档_v3优化.md</code>、schema v2 <code>鉴别诊断schema设计_v2.md</code>、笔记核查 <code>DDx_v2_实验/badcase_v2/analysis.json</code>。</p>
+<ul>
+<li><b>schema v2 的笔记结构</b>：A vs B 成对；顶层 <code>shared_similarities</code>（相同点）；四通道（临床 / 检验 / mNGS / 时间）双向不同点 <code>favor_A / favor_B</code>，每通道有 <code>shared_overlap</code>；<code>interaction_rules</code> 跨通道交互；<code>decision_rule</code>（支持数、翻转数）。</li>
+<li><b>两阶段</b>：Phase I 从训练集折外错例聚合统计骨架 → 大模型润色文字；Phase II 带笔记重跑，按 <code>net_flips &gt; 0</code> 且 <code>support_n ≥ 3</code> 采纳。</li>
+<li><b>测试集结果</b>：E1 4 类准确率 126/200（63.0%），v2 119/200（59.5%），v2 未超过 E1。</li>
+<li><b>错例</b>：v2 病例级 4 类错 81 例，其中 66 例沿用 E1 错误；环节上阴性轴把弱 P2 整例压成阴性 36 例，E1 证据模型漏选 34 例。</li>
+<li><b>笔记质量</b>：流程没有任何内容/事实质检；采纳 11 条中错 4、部分错 7、对 0。</li>
+</ul>
+</div>
+
+<h3>6.1 采纳 11 条笔记：用认知理论视角重新看错在哪</h3>
+<table>
+<colgroup><col style="width:16%"><col style="width:6%"><col style="width:20%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:34%"></colgroup>
+<tr><th>笔记</th><th>轴</th><th>A vs B</th><th>support_n</th><th>净翻转</th><th>核查结论</th><th>认知理论视角的问题类型</th></tr>
+<tr><td>N-E-case_neg_vs_pos</td><td>E</td><td>整例阴性 vs 弱阳</td><td>204</td><td>47</td><td class="warn">部分错</td><td><b>无分化（P3）</b>：整例判阴，未逐条区分真 P2 与背景；交互规则自造阈值，无数据支撑</td></tr>
+<tr><td>N-L-inflam_support</td><td>L</td><td>炎症支持 vs 弱</td><td>100（占位）</td><td>31</td><td class="warn">部分错</td><td><b>证据不可信</b>：支持数是代码写死的占位；阈值写“假设”</td></tr>
+<tr><td>N-R-17a358de0b</td><td>R</td><td>P2_only vs P1+P2</td><td>53</td><td>40</td><td class="warn">部分错</td><td><b>无可对齐差异（P1）</b>：没有定量鉴别特征，文字为套话</td></tr>
+<tr><td>N-R-a72db1c79c</td><td>R</td><td>P2_only vs P1_only</td><td>40</td><td>30</td><td class="warn">部分错</td><td>同上：无可对齐差异</td></tr>
+<tr><td>N-C-a332f78db8</td><td>C</td><td>结核复合群 P1 vs P2</td><td>21</td><td>1</td><td class="bad">错</td><td><b>统计方向反（P6 纠正失败）</b>：笔记 P1 中位 SMRN 3、P2 19；训练集复算 P1 中位 82（n=15）、P2 中位 5（n=36）。<b>对齐错位</b>：把 P1/P2 临床分级和复合群亚种鉴定混为一谈</td></tr>
+<tr><td>N-R-9d410cb0cc</td><td>R</td><td>P1_only vs P1+P2</td><td>21</td><td>19</td><td class="warn">部分错</td><td>无可对齐差异</td></tr>
+<tr><td>N-A-1b29981ed4</td><td>A</td><td>鲍曼不动杆菌 vs 背景</td><td>20</td><td>2</td><td class="bad">错</td><td><b>术语错误（P5 先验知识错）</b>：把 NC（阴性对照）解释成中性粒细胞计数</td></tr>
+<tr><td>N-R-3db6dedd4b</td><td>R</td><td>P1+P2 vs P1_only</td><td>20</td><td>15</td><td class="warn">部分错</td><td>无可对齐差异；与 N-R-9d410cb0cc 是同一对的反向重复</td></tr>
+<tr><td>N-R-e34c464dd8</td><td>R</td><td>P1_only vs multi_P1</td><td>19</td><td>11</td><td class="warn">部分错</td><td>无可对齐差异</td></tr>
+<tr><td>N-A-7dbe45c46b</td><td>A</td><td>粪肠球菌 vs 背景</td><td>17</td><td>1</td><td class="bad">错</td><td>术语错误：NC = 中性粒细胞</td></tr>
+<tr><td>N-R-d6731dcfaf</td><td>R</td><td>P1+P2 vs multi_P1</td><td>14</td><td>11</td><td class="bad">错</td><td><b>定义错误</b>：把 multi_P1（同一病例多个 P1）理解成同一患者多次送检</td></tr>
+</table>
+<p class="small">注：support_n 与净翻转取自 analysis.json 的 notes11_audit；净翻转均为有益翻转、有害为 0，说明“翻转统计”没有识别出内容错误——有益翻转可能来自笔记以外的流程变化，或统计口径问题。N-R-9d410cb0cc 与 N-R-3db6dedd4b 是同一对报告模式的两个方向，可考虑合并。</p>
+
+<!-- ============ 7 映射 ============ -->
+<h2>7. 原理 → 项目 11 条优化的映射</h2>
+<div class="fig">
+<svg viewBox="0 0 1160 520" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="认知原理与项目优化映射图">
+  <defs>
+    <marker id="m1" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7c93"/></marker>
+  </defs>
+  <text x="170" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f3a66">认知科学原理</text>
+  <text x="980" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f3a66">项目 11 条优化（分组）</text>
+
+  <rect x="20" y="40" width="300" height="44" rx="6" fill="#e8eef8" stroke="#3b6cb7"/><text x="170" y="67" text-anchor="middle" font-size="13">P1 结构对齐 / 可对齐差异</text>
+  <rect x="20" y="92" width="300" height="44" rx="6" fill="#e8eef8" stroke="#3b6cb7"/><text x="170" y="119" text-anchor="middle" font-size="13">P2 比较促进抽象</text>
+  <rect x="20" y="144" width="300" height="44" rx="6" fill="#e8eef8" stroke="#3b6cb7"/><text x="170" y="171" text-anchor="middle" font-size="13">P3 分化 / 注意加权</text>
+  <rect x="20" y="196" width="300" height="44" rx="6" fill="#e8eef8" stroke="#3b6cb7"/><text x="170" y="223" text-anchor="middle" font-size="13">P4 变易（对比/分离/泛化/融合）</text>
+  <rect x="20" y="248" width="300" height="44" rx="6" fill="#e8eef8" stroke="#3b6cb7"/><text x="170" y="275" text-anchor="middle" font-size="13">P5 原型 + 样例 / 先验理论</text>
+  <rect x="20" y="300" width="300" height="44" rx="6" fill="#fdeee8" stroke="#d9734e"/><text x="170" y="327" text-anchor="middle" font-size="13">P6 错误驱动更新 + 纠正性反馈</text>
+  <rect x="20" y="352" width="300" height="44" rx="6" fill="#fdeee8" stroke="#d9734e"/><text x="170" y="379" text-anchor="middle" font-size="13">P7 反思需要引导与核对</text>
+  <rect x="20" y="404" width="300" height="44" rx="6" fill="#e8eef8" stroke="#3b6cb7"/><text x="170" y="431" text-anchor="middle" font-size="13">P8 脚本 / 鉴别性特征 / 双过程</text>
+  <rect x="20" y="456" width="300" height="44" rx="6" fill="#e8eef8" stroke="#3b6cb7"/><text x="170" y="483" text-anchor="middle" font-size="13">P9 交错对比 / 近距反例</text>
+
+  <rect x="820" y="40" width="320" height="70" rx="6" fill="#fff5f5" stroke="#c0392b"/>
+  <text x="980" y="66" text-anchor="middle" font-size="13" font-weight="bold">二、经验笔记质量检测</text>
+  <text x="980" y="86" text-anchor="middle" font-size="12">3 事实核查门禁 · 4 统计骨架与文字分离</text>
+  <text x="980" y="102" text-anchor="middle" font-size="12">5 对照实验采纳</text>
+
+  <rect x="820" y="130" width="320" height="50" rx="6" fill="#fffbeb" stroke="#d6a93a"/>
+  <text x="980" y="150" text-anchor="middle" font-size="13" font-weight="bold">一、工程漏洞</text>
+  <text x="980" y="170" text-anchor="middle" font-size="12">1 修复解析失败 · 2 不许比 E1 更差</text>
+
+  <rect x="820" y="200" width="320" height="150" rx="6" fill="#f0faf2" stroke="#5aa469"/>
+  <text x="980" y="226" text-anchor="middle" font-size="13" font-weight="bold">三、鉴别机制本身</text>
+  <text x="980" y="252" text-anchor="middle" font-size="12">6 阴性轴改逐条 P2 判断</text>
+  <text x="980" y="276" text-anchor="middle" font-size="12">7 真 P2 vs 背景菌 A vs B 笔记</text>
+  <text x="980" y="300" text-anchor="middle" font-size="12">8 按菌类型分层</text>
+  <text x="980" y="324" text-anchor="middle" font-size="12">9 外部知识（致病性/定植）</text>
+
+  <rect x="820" y="370" width="320" height="80" rx="6" fill="#f7f9fc" stroke="#6b7c93"/>
+  <text x="980" y="396" text-anchor="middle" font-size="13" font-weight="bold">四、评测方式</text>
+  <text x="980" y="418" text-anchor="middle" font-size="12">10 三种口径并行报告</text>
+  <text x="980" y="438" text-anchor="middle" font-size="12">11 折外验证，测试集只评一次</text>
+
+  <g stroke="#6b7c93" stroke-width="1.4" fill="none" marker-end="url(#m1)">
+    <path d="M320,62 C520,62 620,250 820,252"/>
+    <path d="M320,62 C520,62 620,276 820,276"/>
+    <path d="M320,114 C540,114 620,276 820,276"/>
+    <path d="M320,166 C540,166 620,252 820,252"/>
+    <path d="M320,166 C540,166 620,300 820,300"/>
+    <path d="M320,218 C540,218 620,276 820,276"/>
+    <path d="M320,270 C540,270 620,86 820,86"/>
+    <path d="M320,270 C540,270 620,324 820,324"/>
+    <path d="M320,322 C540,322 620,86 820,86"/>
+    <path d="M320,322 C540,322 620,66 820,66"/>
+    <path d="M320,374 C540,374 620,66 820,66"/>
+    <path d="M320,374 C540,374 620,102 820,102"/>
+    <path d="M320,426 C540,426 620,170 820,170"/>
+    <path d="M320,426 C540,426 620,276 820,276"/>
+    <path d="M320,478 C540,478 620,276 820,276"/>
+  </g>
+</svg>
+<div class="cap">图 2　认知原理与项目优化的对应关系（连线示意，具体说明见下表）</div>
+</div>
+
+<table>
+<colgroup><col style="width:6%"><col style="width:26%"><col style="width:22%"><col style="width:46%"></colgroup>
+<tr><th>优化</th><th>内容</th><th>对应认知原理</th><th>可操作的设计建议（基于理论）</th></tr>
+<tr><td>1</td><td>修复 17 例解析失败，不再静默回退 E1</td><td>P6 错误驱动：错误必须被“看见”才能驱动修正</td><td>解析失败单独计数并输出清单；失败重试一次；报告中把“回退 E1”的病例单独标注，避免掩盖 v2 与 E1 的差异。这是工程问题，认知理论只提供“不要隐藏错误信号”的类比。</td></tr>
+<tr><td>2</td><td>“不许比 E1 更差”保护</td><td>P8 双过程：快的模式识别（E1）与慢的分析（大模型）互相核对；系统 2 只有在发现明确异常时才推翻系统 1</td><td>把 E1 当作“系统 1”的稳定输出；大模型删除 E1 已报 P2 时，必须给出明确的背景菌证据（如 SMRN/NC 极低、同批 NC 高频），并记录理由；无理由则保留 E1。</td></tr>
+<tr><td>3</td><td>采纳前事实核查门禁</td><td>P7 反思需要引导与核对（自由反思不如有提示/示范）；P6 纠正性反馈；P5 先验知识决定特征如何解释</td><td>建立三类核查：① 术语表（NC = 阴性对照）；② 定义表（multi_P1 = 同一病例多个 P1）；③ 统计方向复算（笔记声称的中位数/方向 vs 训练集全体）。任一不过 → 拒绝采纳。相当于给“反思”加上外部反馈。</td></tr>
+<tr><td>4</td><td>统计骨架与文字分离</td><td>P5 原型/分布由数据决定；P1 对齐需要正确的共同维度；公开讨论“对照当时写下的记录，不对照记忆”</td><td>笔记中的所有数字、阈值、方向由程序从训练集计算并写入结构化字段；大模型只能引用这些字段写解释，输出后程序校验文字中出现的数字是否与骨架一致。</td></tr>
+<tr><td>5</td><td>笔记采纳改为对照实验</td><td>P2 比较的调节变量：有明确目标的比较才有效；P6 预测误差需要可靠的结果信号</td><td>训练集折外比较“给这条笔记” vs “不给这条笔记”，同一批病例、同一提示，只差笔记；报告有益/有害翻转及其置信区间；净提升且通过第 3 条门禁才采纳。取消代码强制采纳。</td></tr>
+<tr><td>6</td><td>阴性轴改逐条 P2 判断</td><td>P3 分化：把原来混为一类的“弱 P2”拆成真 P2 与背景菌；P8 鉴别性特征</td><td>病例级“有无感染”与条目级“这条 P2 报不报”分开判断；逐条用 SMRN/NC、菌类型、近窗炎症做鉴别；禁止因整例判阴清空条目。</td></tr>
+<tr><td>7</td><td>积累“真 P2 vs 背景菌”A vs B 笔记</td><td>P1 可对齐差异；P9 近距反例；P8 定义性 vs 鉴别性特征</td><td>配对原则：选<b>表面相似、标签不同</b>的近距对（同菌或同类菌，一声一个报 P2、一个不报）。笔记的相同点写“为何易混”（共同维度），不同点只写挂在共同维度上的可对齐差异（如同一指标的高低），并给出方向经过复算的区分规则。</td></tr>
+<tr><td>8</td><td>按菌类型分层</td><td>P4 变易理论“分离”：在一个维度（菌类型）内看其他指标的变化；P3 注意加权：不同类别的诊断维度不同</td><td>细菌 / 真菌 / 病毒 / 结核复合群分别统计 SMRN、SMRN/NC 分布与 P1/P2 分界；笔记标注适用的菌类型（schema 的 <code>pathogen_types</code>、<code>type_gates</code>）；防止把一个类型的阈值套到另一个类型。</td></tr>
+<tr><td>9</td><td>外部知识（致病性、定植部位）</td><td>P5 理论知识（Murphy &amp; Medin）：背景理论把特征连成连贯解释；P8 疾病脚本的易感条件</td><td>只对 E1 漏选的条目引入外部知识，作为“先验”帮助区分定植与感染；外部知识必须有出处，且先小规模折外验证是否有增益。</td></tr>
+<tr><td>10</td><td>三种口径并行报告</td><td>P2 / P8：区分“模式碰巧对”与“真正辨对”</td><td>病例级 4 类准确率、整份菌名一致、条目级 P1/P2 召回与精确率同时报告，避免只看一种口径得出乐观结论。</td></tr>
+<tr><td>11</td><td>折外验证，测试集只评一次</td><td>P7 经验学习圈中的“主动实验”应在独立情境检验；防止对测试集过拟合</td><td>所有门禁阈值、规则只在训练集折外调；测试集冻结后评一次。</td></tr>
+</table>
+
+<!-- ============ 8 笔记设计 ============ -->
+<h2>8. 从认知理论出发，对 A vs B 笔记本身的设计建议</h2>
+
+<h3>8.1 “相同点”栏：写对齐骨架，不写表面巧合</h3>
+<ul>
+<li>P1 告诉我们，相同点的作用是确定 A、B 在哪个共同结构上对齐。建议相同点至少包含一条<b>机制/关系层面</b>的共同点，例如“两者都是低序列数检出，且 NC 中同批出现”，而不是“两者都是细菌”。</li>
+<li>检查方法：相同点所写的维度，是否也出现在不同点的 favor_A / favor_B 中？如果相同点和不同点完全不在同一维度上，说明没有对齐。</li>
+</ul>
+
+<h3>8.2 “不同点”栏：只写可对齐差异，并标明方向与数据来源</h3>
+<ul>
+<li>每个不同点写成三元组：<b>（共同维度，A 侧取值/方向，B 侧取值/方向）</b>，数字由统计骨架填入（优化 4）。</li>
+<li>方向必须与训练集全体复算一致（优化 3）。结核那条笔记就是“维度对了、方向反了”。</li>
+</ul>
+
+<h3>8.3 “区分规则”栏：可检验、有适用范围</h3>
+<ul>
+<li>规则写成可执行的条件（指标、比较符、阈值、适用菌类型），并附支持数、折外精度、对照实验的净提升（优化 5、8）。</li>
+<li>不写“结合临床综合判断”这类无法检验的话。</li>
+</ul>
+
+<div class="fig">
+<svg viewBox="0 0 1160 470" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="认知启发的笔记生成与核查流程">
+  <defs>
+    <marker id="f1" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#3b6cb7"/></marker>
+    <marker id="f2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect x="20" y="30" width="200" height="80" rx="8" fill="#e8eef8" stroke="#3b6cb7"/>
+  <text x="120" y="60" text-anchor="middle" font-size="14" font-weight="bold">① 选近距 A/B 对</text>
+  <text x="120" y="82" text-anchor="middle" font-size="12">表面相似、标签不同</text>
+  <text x="120" y="100" text-anchor="middle" font-size="12">（P9 近距反例）</text>
+  <line x1="220" y1="70" x2="250" y2="70" stroke="#3b6cb7" stroke-width="2" marker-end="url(#f1)"/>
+
+  <rect x="255" y="30" width="200" height="80" rx="8" fill="#e8eef8" stroke="#3b6cb7"/>
+  <text x="355" y="60" text-anchor="middle" font-size="14" font-weight="bold">② 程序算统计骨架</text>
+  <text x="355" y="82" text-anchor="middle" font-size="12">共同维度上的分布</text>
+  <text x="355" y="100" text-anchor="middle" font-size="12">按菌类型分层（P4/P5）</text>
+  <line x1="455" y1="70" x2="485" y2="70" stroke="#3b6cb7" stroke-width="2" marker-end="url(#f1)"/>
+
+  <rect x="490" y="30" width="200" height="80" rx="8" fill="#e8eef8" stroke="#3b6cb7"/>
+  <text x="590" y="60" text-anchor="middle" font-size="14" font-weight="bold">③ 大模型写解释</text>
+  <text x="590" y="82" text-anchor="middle" font-size="12">相同点 / 不同点 / 规则</text>
+  <text x="590" y="100" text-anchor="middle" font-size="12">只能引用骨架数字</text>
+  <line x1="690" y1="70" x2="720" y2="70" stroke="#3b6cb7" stroke-width="2" marker-end="url(#f1)"/>
+
+  <rect x="725" y="20" width="220" height="100" rx="8" fill="#fff5f5" stroke="#c0392b" stroke-width="2"/>
+  <text x="835" y="48" text-anchor="middle" font-size="14" font-weight="bold" fill="#a5281b">④ 事实核查门禁</text>
+  <text x="835" y="70" text-anchor="middle" font-size="12">术语表 · 定义表</text>
+  <text x="835" y="88" text-anchor="middle" font-size="12">统计方向复算 · 数字一致</text>
+  <text x="835" y="106" text-anchor="middle" font-size="12">（P6/P7 外部反馈）</text>
+  <line x1="945" y1="70" x2="975" y2="70" stroke="#3b6cb7" stroke-width="2" marker-end="url(#f1)"/>
+
+  <rect x="980" y="30" width="160" height="80" rx="8" fill="#f0faf2" stroke="#5aa469"/>
+  <text x="1060" y="60" text-anchor="middle" font-size="14" font-weight="bold">⑤ 对照实验</text>
+  <text x="1060" y="82" text-anchor="middle" font-size="12">给 vs 不给</text>
+  <text x="1060" y="100" text-anchor="middle" font-size="12">折外净提升</text>
+
+  <path d="M835,120 L835,170 L590,170 L590,115" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#f2)"/>
+  <text x="712" y="190" text-anchor="middle" font-size="12" fill="#a5281b">不过关 → 退回重写或丢弃</text>
+
+  <rect x="20" y="230" width="1120" height="220" rx="8" fill="#fbfcff" stroke="#cfd8e6"/>
+  <text x="580" y="258" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f3a66">笔记模板示意：真 P2 (A) vs 背景菌 (B)</text>
+
+  <rect x="40" y="275" width="340" height="155" rx="6" fill="#fff" stroke="#3b6cb7"/>
+  <text x="210" y="300" text-anchor="middle" font-size="13" font-weight="bold">相同点（对齐骨架）</text>
+  <text x="55" y="326" font-size="12">· 都是低序列数检出</text>
+  <text x="55" y="348" font-size="12">· 都可能在同批 NC 中出现</text>
+  <text x="55" y="370" font-size="12">· 都缺少明确的临床指向</text>
+  <text x="55" y="400" font-size="11" fill="#555">→ 这些共同维度决定下面比较什么</text>
+
+  <rect x="400" y="275" width="360" height="155" rx="6" fill="#fff" stroke="#3b6cb7"/>
+  <text x="580" y="300" text-anchor="middle" font-size="13" font-weight="bold">不同点（可对齐差异）</text>
+  <text x="415" y="326" font-size="12">· SMRN/NC：A 侧较高 ↔ B 侧较低</text>
+  <text x="415" y="348" font-size="12">· 同批 NC 频率：A 侧低 ↔ B 侧高</text>
+  <text x="415" y="370" font-size="12">· 近窗炎症：A 侧支持 ↔ B 侧不支持</text>
+  <text x="415" y="400" font-size="11" fill="#a5281b">数字与方向：程序从训练集填入并复算</text>
+
+  <rect x="780" y="275" width="340" height="155" rx="6" fill="#fff" stroke="#5aa469"/>
+  <text x="950" y="300" text-anchor="middle" font-size="13" font-weight="bold">区分规则（可检验）</text>
+  <text x="795" y="326" font-size="12">· 若 SMRN/NC ≥ 阈值(类型) 且</text>
+  <text x="795" y="348" font-size="12">  近窗炎症支持 → 倾向 A（真 P2）</text>
+  <text x="795" y="370" font-size="12">· 适用菌类型：___（分层）</text>
+  <text x="795" y="400" font-size="11" fill="#555">支持数 / 折外精度 / 对照净提升</text>
+</svg>
+<div class="cap">图 3　认知理论启发的笔记生成—核查流程与笔记模板示意（模板中的条目为结构示意，不含真实统计数字）</div>
+</div>
+
+<h3>8.4 与 MedExpMem 的对照</h3>
+<p>MedExpMem（arXiv:2605.22872）同样采用 A vs B 成对经验笔记和两阶段构建，其引言引用 Schmidt 等 1990 的疾病脚本理论。值得注意的是，MedExpMem 写明两阶段“都由专家核实的诊断知识引导”（guided by expert-verified diagnostic knowledge），其数据来源 Eurorad 每个病例都带有专家标注的影像所见和讨论。我们的 mNGS 项目<b>没有专家讨论</b>，一声标注只给 P1/P2/阴性标签，所以“外部核对”只能来自：术语/定义表、训练集统计复算、对照实验。<b>这三样就是我们版本的“专家核实”。</b></p>
+
+<!-- ============ 9 论文清单 ============ -->
+<h2>9. 高质量论文清单（待决定是否入 Notion「优秀论文收藏」）</h2>
+<table>
+<colgroup><col style="width:4%"><col style="width:34%"><col style="width:8%"><col style="width:38%"><col style="width:16%"></colgroup>
+<tr><th>#</th><th>标题 / 作者 / 出处</th><th>年份</th><th>学习重点（为什么值得收藏）</th><th>链接</th></tr>
+<tr><td>1</td><td>Structure-mapping: A theoretical framework for analogy — Gentner, <i>Cognitive Science</i></td><td>1983</td><td>结构映射、系统性原理；A vs B 笔记“相同点”栏的理论基础</td><td><a href="https://doi.org/10.1207/s15516709cog0702_3">doi</a></td></tr>
+<tr><td>2</td><td>Structural alignment during similarity comparisons — Markman &amp; Gentner, <i>Cognitive Psychology</i></td><td>1993</td><td>比较 = 结构对齐</td><td><a href="https://doi.org/10.1006/cogp.1993.1011">doi</a></td></tr>
+<tr><td>3</td><td>Splitting the differences: A structural alignment view of similarity — Markman &amp; Gentner, <i>JML</i></td><td>1993</td><td>可对齐差异 vs 不可对齐差异；相似对反而列出更多差异</td><td><a href="https://doi.org/10.1006/jmla.1993.1027">doi</a></td></tr>
+<tr><td>4</td><td>Structure mapping in analogy and similarity — Gentner &amp; Markman, <i>American Psychologist</i></td><td>1997</td><td>结构映射综述</td><td><a href="https://doi.org/10.1037//0003-066x.52.1.45">doi</a></td></tr>
+<tr><td>5</td><td>Schema induction and analogical transfer — Gick &amp; Holyoak, <i>Cognitive Psychology</i></td><td>1983</td><td>两个类比 → 图式归纳</td><td><a href="https://doi.org/10.1016/0010-0285(83)90002-6">doi</a></td></tr>
+<tr><td>6</td><td>Analogical encoding facilitates knowledge transfer in negotiation — Loewenstein, Thompson &amp; Gentner, <i>PBR</i></td><td>1999</td><td>并排比较 vs 逐个学习</td><td><a href="https://link.springer.com/article/10.3758/BF03212967">Springer</a></td></tr>
+<tr><td>7</td><td>Learning and transfer: A general role for analogical encoding — Gentner, Loewenstein &amp; Thompson, <i>JEP</i></td><td>2003</td><td>类比编码的一般作用</td><td><a href="https://doi.org/10.1037/0022-0663.95.2.393">doi</a></td></tr>
+<tr><td>8</td><td>Learning through case comparisons: A meta-analytic review — Alfieri, Nokes-Malach &amp; Schunn, <i>Educational Psychologist</i></td><td>2013</td><td>元分析 d = 0.50；比较目标、原理呈现等调节变量</td><td><a href="https://doi.org/10.1080/00461520.2013.775712">doi</a></td></tr>
+<tr><td>9</td><td>Teaching the conceptual structure of mathematics — Richland, Stigler &amp; Holyoak, <i>Educational Psychologist</i></td><td>2012</td><td>比较需要支持才能让人看见对应关系（并排、对齐、手势）</td><td><a href="https://doi.org/10.1080/00461520.2012.667065">doi</a></td></tr>
+<tr><td>10</td><td>Perceptual learning: Differentiation or enrichment? — Gibson &amp; Gibson, <i>Psychological Review</i></td><td>1955</td><td>分化观：学习是变得更能分辨</td><td><a href="https://doi.org/10.1037/h0048826">doi</a></td></tr>
+<tr><td>11</td><td>Perceptual learning — Goldstone, <i>Annual Review of Psychology</i></td><td>1998</td><td>注意加权、分化、单元化、印记四机制</td><td><a href="https://www.annualreviews.org/content/journals/10.1146/annurev.psych.49.1.585">Annual Reviews</a></td></tr>
+<tr><td>12</td><td>Perceptual learning and human expertise — Kellman &amp; Garrigan, <i>Physics of Life Reviews</i></td><td>2009</td><td>知觉学习与专家能力</td><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6198797/">PMC</a></td></tr>
+<tr><td>13</td><td>ALCOVE: An exemplar-based connectionist model of category learning — Kruschke, <i>Psychological Review</i></td><td>1992</td><td>误差驱动调整维度注意权重；可类比“按错误调整特征权重”</td><td><a href="https://doi.org/10.1037/0033-295x.99.1.22">doi</a></td></tr>
+<tr><td>14</td><td>Human category learning — Ashby &amp; Maddox, <i>Annual Review of Psychology</i></td><td>2005</td><td>类别学习多系统（显式规则 vs 内隐程序）</td><td><a href="https://www.annualreviews.org/content/journals/10.1146/annurev.psych.56.091103.070217">Annual Reviews</a></td></tr>
+<tr><td>15</td><td>The role of theories in conceptual coherence — Murphy &amp; Medin, <i>Psychological Review</i></td><td>1985</td><td>背景理论决定类别凝聚性；外部知识的作用</td><td><a href="https://doi.org/10.1037//0033-295x.92.3.289">doi</a></td></tr>
+<tr><td>16</td><td>Learning from errors — Metcalfe, <i>Annual Review of Psychology</i></td><td>2017</td><td>出错 + 纠正性反馈；高自信错误易纠正</td><td><a href="https://doi.org/10.1146/annurev-psych-010416-044022">doi</a></td></tr>
+<tr><td>17</td><td>Learning concepts and categories: Is spacing the “enemy of induction”? — Kornell &amp; Bjork, <i>Psychological Science</i></td><td>2008</td><td>交错 vs 集中</td><td><a href="https://journals.sagepub.com/doi/10.1111/j.1467-9280.2008.02127.x">Sage</a></td></tr>
+<tr><td>18</td><td>Putting category learning in order — Carvalho &amp; Goldstone, <i>Memory &amp; Cognition</i></td><td>2014</td><td>集中利于类内共同点，交错利于类间差异</td><td><a href="https://doi.org/10.3758/s13421-013-0371-0">doi</a></td></tr>
+<tr><td>19</td><td>A cognitive perspective on medical expertise — Schmidt, Norman &amp; Boshuizen, <i>Academic Medicine</i></td><td>1990</td><td>疾病脚本；MedExpMem 引用</td><td><a href="https://journals.lww.com/academicmedicine/abstract/1990/10000/a_cognitive_perspective_on_medical_expertise_.1.aspx">lww</a></td></tr>
+<tr><td>20</td><td>Educational strategies to promote clinical diagnostic reasoning — Bowen, <i>NEJM</i></td><td>2006</td><td>定义性特征 vs 鉴别性特征；短名单比较</td><td><a href="https://www.nejm.org/doi/full/10.1056/nejmra054782">NEJM</a></td></tr>
+<tr><td>21</td><td>Practice makes perfect: The critical role of mixed practice in the acquisition of ECG interpretation skills — Hatala, Brooks &amp; Norman, <i>Advances in Health Sciences Education</i></td><td>2003</td><td>医学诊断中的混合/对比练习</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/12652166/">PubMed</a></td></tr>
+<tr><td>22</td><td>A time for telling — Schwartz &amp; Bransford, <i>Cognition and Instruction</i></td><td>1998</td><td>对比案例建立分化的先验知识</td><td><a href="https://eric.ed.gov/?id=EJ582423">ERIC</a></td></tr>
+<tr><td>23</td><td>Integrating memories in the human brain: Hippocampal-midbrain encoding of overlapping events — Shohamy &amp; Wagner, <i>Neuron</i></td><td>2008</td><td>重叠经验的神经整合与概括</td><td><a href="https://www.cell.com/neuron/fulltext/S0896-6273(08)00805-2">Cell</a></td></tr>
+<tr><td>24</td><td>Why won't you change your mind? — McNeil &amp; Alibali, <i>Child Development</i></td><td>2005</td><td>已有错误观念抵抗纠正；提醒错误笔记一旦写入会持续影响</td><td><a href="https://doi.org/10.1111/j.1467-8624.2005.00884.x">doi</a></td></tr>
+<tr><td>25</td><td>MedExpMem: Adapting experience memory for differential diagnosis — Feng 等, arXiv:2605.22872（MICCAI 2026）</td><td>2026</td><td>项目直接借鉴对象；A vs B 成对经验笔记、两阶段、专家核实</td><td><a href="https://arxiv.org/abs/2605.22872">arXiv</a></td></tr>
+</table>
+
+<!-- ============ 10 结论 ============ -->
+<h2>10. 总结</h2>
+<div class="box">
+<ol>
+<li><b>理论上有充分依据</b>：人脑学习分辨 A 与 B 的异同，核心是“结构对齐 → 可对齐差异凸显 → 抽象规则 → 错误驱动修正”的循环；分化、变易、类别学习、临床脚本等理论从不同角度补充了这个循环。</li>
+<li><b>我们的 schema 方向正确</b>：“相同点 / 不同点 / 区分规则”的成对笔记结构，对应认知科学中最核心的结构对齐与可对齐差异。</li>
+<li><b>缺的是“核对”</b>：认知科学与医学教育都表明，反思和总结本身不保证正确，需要引导和外部反馈。我们的流程恰好没有事实质检，导致 11 条采纳笔记没有一条完全正确。</li>
+<li><b>优先落地</b>：优化 3（事实核查门禁）、4（统计骨架与文字分离）、5（对照实验采纳）对应 P6/P7；优化 6（逐条 P2 判断）、7（真 P2 vs 背景 A vs B 笔记）对应 P1/P3/P9。</li>
+</ol>
+</div>
+
+<p class="small">说明：本报告中的项目数字（126/200、119/200、81 例、36 例、11 条笔记核查结论等）均来自交接文档与 badcase_v2/analysis.json；认知理论部分的效应量（d = 0.50、0.38 等）来自对应论文摘要。未调用任何大模型 API。</p>
+
+</div>
+</body>
+</html>

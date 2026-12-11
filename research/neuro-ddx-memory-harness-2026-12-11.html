@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>神经认知原理 → mNGS 鉴别诊断记忆/Harness｜2026-12-11</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1a1a1a;--muted:#555;--line:#d0d7de;--accent:#1f3a66;--ok:#0a7a3e;--warn:#8a6d00;--bad:#a11;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 64px}
+@media(min-width:720px){.wrap{padding:28px 24px 72px}}
+nav.top{background:#1f3a66;color:#fff;padding:10px 0;position:sticky;top:0;z-index:10}
+nav.top .wrap{padding-top:0;padding-bottom:0;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+nav.top a{color:#dce8ff;text-decoration:none;font-size:14px}
+nav.top a:hover{text-decoration:underline;color:#fff}
+nav.top .brand{font-weight:700;color:#fff;margin-right:8px}
+h1{font-size:1.55rem;line-height:1.3;margin:12px 0 8px;color:var(--accent)}
+h2{font-size:1.25rem;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--accent);color:var(--accent)}
+h3{font-size:1.05rem;margin:18px 0 8px;color:#243b5a}
+.meta{color:var(--muted);font-size:0.9rem;margin-bottom:12px}
+.box{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.okbox{background:#f0faf2;border-color:#b7dfc0}
+.warnbox{background:#fffbeb;border-color:#f5d78e}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.card h3{margin-top:0}
+table{border-collapse:collapse;width:100%;font-size:0.88rem;margin:10px 0 16px}
+th,td{border:1px solid var(--line);padding:8px;vertical-align:top;word-break:break-word}
+th{background:#eef2f7;text-align:left}
+.tag{display:inline-block;background:#e8eef8;border-radius:4px;padding:1px 7px;margin:1px 2px;font-size:12px}
+.tag.hi{background:#d9f2e3}.tag.mid{background:#fff1cc}.tag.lo{background:#f0f0f0}
+.tag.mig{background:#ffe8d6}.tag.lit{background:#e0e7ff}
+ul,ol{margin:6px 0 8px 1.2em;padding:0}
+li{margin:4px 0}
+code{background:#f0f0f0;padding:1px 5px;border-radius:4px;font-size:0.85em}
+a{color:#1d5fbf}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kpi .n{font-size:1.35rem;font-weight:700;color:var(--accent)}
+.kpi .l{font-size:12px;color:var(--muted)}
+.io{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.8rem;background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow:auto;white-space:pre-wrap}
+.footer{margin-top:36px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.list a.block{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;text-decoration:none;color:inherit}
+.list a.block:hover{border-color:#3b6cb7;box-shadow:0 2px 8px rgba(31,58,102,.08)}
+.list .t{font-weight:700;color:var(--accent);font-size:1.05rem}
+.list .d{font-size:0.9rem;color:var(--muted);margin-top:4px}
+</style>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+<span class="brand">CogSci × mNGS 站点</span>
+<a href="../index.html">首页</a>
+<a href="../panorama.html">全景目录</a>
+<a href="./neuro-ddx-memory-harness-2026-12-11.html">神经→mNGS 调研</a>
+<a href="./coco-ab-discrimination-2026-12-10.html">Coco AB 分辨调研</a>
+</div></nav>
+<div class="wrap">
+<h1>神经认知原理如何支持“比较同异”的鉴别诊断？迁到 mNGS 的算法与记忆模块</h1>
+<div class="meta">论文鸟 · 2026-12-11（Asia/Shanghai）· 承接 Coco 2026-12-10 心理侧调研 · 公开论文源核实 · 未改项目代码 · 未调用硅基流动 API · 无患者可识别信息</div>
+
+<div class="kpi">
+<div class="c"><div class="n">6</div><div class="l">渠道/来源类</div></div>
+<div class="c"><div class="n">1131</div><div class="l">CogSci2026 官方条目扫描</div></div>
+<div class="c"><div class="n">15</div><div class="l">会议内精选展示</div></div>
+<div class="c"><div class="n">12</div><div class="l">经典神经文献核实</div></div>
+</div>
+
+<h2>0. 覆盖数据（先看这里）</h2>
+<div class="box"><table><tr><th>时间窗</th><td>2026-12-11 下午（Asia/Shanghai）；文献本身约 1995–2026（经典神经框架）+ CogSci 2026 官方卷</td></tr><tr><th>渠道/网站数</th><td>6：CogSci 2026 官方摘要库（本地 official_volume48_abstracts.json，1131 条）、PubMed/PMC 公开全文、作者/机构公开页（如 Gatsby Dayan papers）、网页学术检索（tvly）、Coco 已有心理侧调研 HTML、mNGS 交接文档</td></tr><tr><th>检索/浏览次数</th><td>网页检索约 14 次 + 全文抽取约 7 次 + CogSci 官方摘要关键词扫描 1 次（多组正则）+ 本地文件读取若干</td></tr><tr><th>命中条数</th><td>CogSci 宽关键词命中约 308 条；标题收紧命中 16 条；本轮展示精选 15 条 CogSci + 经典神经文献 12 篇（含 Coco 已核 1 篇承接）</td></tr><tr><th>展示 TopN</th><td>20</td></tr><tr><th>已知缺口</th><td><ol><li>专家临床鉴别诊断的神经证据仍稀疏：有 illness script/工作记忆/模糊病例 fMRI，但没有“两病例四通道相同点/不同点”任务的直接神经数据，更没有 mNGS 场景</li><li>模式分离“行为=齿状回”并非无争议；近年有研究提示海马外区域也参与</li><li>多巴胺 RPE 人类证据多为 BOLD/间接标记，不能等同灵长类单细胞</li><li>COVIS 双系统边界任务依赖，信息整合系统细节有修订</li><li>未登录 CNKI/万方/PsycINFO 数据库本体；Exa/Tavily MCP 未授权，主要用 CLI tvly + 本地官方库</li><li>本轮未做任何诊断实验，不声称准确率提升</li><li>Notion 项目标签无现成「mNGS/cogsci」选项，将用 pathogen-diagnosis + 致病菌诊断，并在正文注明</li></ol></td></tr></table></div>
+
+<h2>1. 结论（先看）</h2>
+<div class="okbox box">
+<p><b>能结合，而且神经侧补上之后，可以落到一套可实现的记忆/Harness 设计；但还不能说已经做成了更准的诊断器。</b></p>
+<ol>
+<li><b>人脑如何分辨相似与差异：</b>先对齐共同结构，再让挂在共同维度上的差异显影；海马用模式分离避免相似记忆糊在一起，用模式完成从残缺线索找回旧例；多巴胺预测误差决定何时更新；规则与统计直觉可能分属不同神经回路；长期靠海马情景 + 皮层慢速交错巩固。</li>
+<li><b>能迁到 mNGS 的：</b>四通道结构对齐、可对齐差异索引、真P2 vs 背景的逐条比较、错误门控更新、情景库/规则库双记忆、交错巩固——与现有 S1–S7 和“相同点/不同点/区分规则”一致，并针对交接里“阴性轴整例误压、笔记无质检”给出机制级理由。</li>
+<li><b>迁成什么：</b>Align–Diff–Update（ADU）工作流 + Agent Harness 六模块记忆（Episodic / Diff Index / Rule / Procedural / PE Gate / Consolidation）。</li>
+<li><b>不能夸大的：</b>专家临床鉴别的神经证据仍稀；本轮无实验，不报告新准确率。</li>
+</ol>
+</div>
+
+
+<h2>3. 与 Coco 心理侧调研的关系</h2>
+<div class="okbox box">
+<p><b>承接，不重复当新发现：</b>Coco（2026-12-10）九条原理（结构对齐、比较促进抽象、分化与注意加权、变易、原型样例、错误驱动、反思核对、疾病脚本、交错对比）方向正确；并已指出笔记质检缺失与神经机制未展开。</p>
+<p><b>本轮补上：</b></p>
+<ul>
+<li>海马模式分离/完成、多巴胺 RPE、COVIS 双系统、CLS、知觉学习反向层级、关系比较的海马–前额叶证据，以及有限的临床推理 fMRI。</li>
+<li>把“相同点/不同点/区分规则”推进到可实现的 ADU 算法与 Harness 记忆拆分。</li>
+<li>用 CogSci 2026 官方卷内论文作为“像会议那样迁移”的会议内证据（不是旧届）。</li>
+</ul>
+<p><b>是否纠正心理侧？</b>未发现需推翻的结论。仅收紧表述：①“反思/总结”本身不保证正确（Coco 已强调），神经上对应必须有外部反馈/PE 门控；②疾病脚本有认知文献，神经直接证据仍弱，不能写成“已有清晰脑区算法”。</p>
+<p>Coco 原文站点页：<a href="./coco-ab-discrimination-2026-12-10.html">人脑如何学习分辨 A 与 B</a></p>
+</div>
+
+
+<h2>2. 神经 / 生物学原理（本轮核实）</h2>
+<div class="card">
+<h3>N1 · 海马模式分离 / 模式完成 <span class="tag lit">文献直接支持（机制）+ 迁移设计（指纹编码）</span></h3>
+<p><span class="tag">背景问题+场景</span> 背景问题：两个病例或两条候选看起来很像，如何避免混成一条记忆？如何从残缺线索想起旧例？</p>
+<p><b>神经/生物学主张（核实）：</b>齿状回/CA3 倾向把相似输入正交化（pattern separation）；CA3/CA1 可用部分线索完成既有模式（pattern completion）。Bakker et al. 2008；Yassa &amp; Stark 2011。</p>
+<p><b>支持到什么程度：</b>支持到：人类高分辨率 fMRI 与计算模型一致地区分“相似诱饵 vs 重复”。争议：亚区定位与海马外贡献、行为任务是否纯测分离。</p>
+<p><b>迁到 mNGS：</b>mNGS：对易混对（真 P2 vs 背景菌；P1 vs 竞争菌）强制写入可对齐差异维度，禁止只存笼统相似。记忆键用“对齐后的差异指纹”，避免相似病例互相覆盖。</p>
+</div><div class="card">
+<h3>N2 · 预测误差驱动更新（多巴胺/强化学习式） <span class="tag lit">文献支持（PE）+ 项目内已有问题对齐（迁移设计）</span></h3>
+<p><span class="tag">背景问题+场景</span> 背景问题：长期训练中，什么时候该改“诊断规则/经验笔记”？</p>
+<p><b>神经/生物学主张（核实）：</b>预期与结果不符产生 RPE；多巴胺神经元可编码 RPE（Schultz, Dayan, Montague 1997）。错误才强更新。</p>
+<p><b>支持到什么程度：</b>支持到：灵长类单细胞强；人类多为间接。不支持：把任意 LLM 自评当 RPE。</p>
+<p><b>迁到 mNGS：</b>mNGS：仅在对照实验显示净提升、或金标准反馈显示错判时更新笔记权重；禁止“用过就算有益”。对应交接文档优化 3/5 与阴性轴误压问题。</p>
+</div><div class="card">
+<h3>N3 · 类别学习双系统（规则 vs 程序/内隐） <span class="tag lit">文献支持 + 迁移设计</span></h3>
+<p><span class="tag">背景问题+场景</span> 背景问题：有的鉴别靠可说清的规则，有的靠多指标统计整合。</p>
+<p><b>神经/生物学主张（核实）：</b>COVIS：规则系统依赖 PFC/前扣带/尾状核头 + 工作记忆；信息整合更依赖纹状体等程序学习；海马助规则长期保持（Ashby &amp; Maddox；Seger &amp; Miller）。</p>
+<p><b>支持到什么程度：</b>支持到：双系统框架有大量行为与神经证据；边界任务依赖。</p>
+<p><b>迁到 mNGS：</b>mNGS：显式笔记（相同点/不同点/区分规则）= 规则系统产物；E1 类阈值/统计特征 = 程序系统。两套并行，规则失败时回退统计，统计冲突时要求规则解释。</p>
+</div><div class="card">
+<h3>N4 · 注意加权与知觉学习 <span class="tag lit">承接 Coco P3/P4 + 神经侧补充</span></h3>
+<p><span class="tag">背景问题+场景</span> 背景问题：四通道里哪些维度该被“看见”？</p>
+<p><b>神经/生物学主张（核实）：</b>知觉学习含注意加权/分化等（Goldstone 等，Coco 已述）；Reverse Hierarchy：先高层再向精细特征（Ahissar &amp; Hochstein 2004）。</p>
+<p><b>支持到什么程度：</b>支持到：注意引导学什么；并非所有任务都需注意。</p>
+<p><b>迁到 mNGS：</b>mNGS：按菌类型/策略轴维护可学习的通道权重（临床/检验/mNGS/时间）；用控制变量配对（变易分离）估计单维度区分力。</p>
+</div><div class="card">
+<h3>N5 · 互补学习系统 + 交错巩固 <span class="tag lit">文献支持 + 迁移设计</span></h3>
+<p><span class="tag">背景问题+场景</span> 背景问题：既要快速记下错例，又要抽出可复用规则且不互相冲掉。</p>
+<p><b>神经/生物学主张（核实）：</b>CLS：海马快速稀疏情景记忆；新皮层慢速交错整合（McClelland et al. 1995；O’Reilly et al. 2014）。</p>
+<p><b>支持到什么程度：</b>支持到：经典框架；细节（重放、睡眠）持续更新。</p>
+<p><b>迁到 mNGS：</b>mNGS：情景库存具体病例对与结果；规则库存质检通过的区分规则；用交错回放（多轴、多菌类型混合）巩固，避免只刷阴性轴。</p>
+</div><div class="card">
+<h3>N6 · 关系绑定与比较（海马–前额叶） <span class="tag lit">部分文献支持 + 承接 Coco P1/P2</span></h3>
+<p><span class="tag">背景问题+场景</span> 背景问题：如何比较两种诊断导向结果的相同与不同？</p>
+<p><b>神经/生物学主张（核实）：</b>海马支持关系绑定与比较；前额叶支持规则操控与工作记忆中的比较（Olsen et al. 2012；类别学习中的 PFC）。</p>
+<p><b>支持到什么程度：</b>支持到：关系/比较有神经证据；“结构映射”主要来自认知理论（Coco），神经直接映射仍有限。</p>
+<p><b>迁到 mNGS：</b>mNGS：比较算子强制输出 shared_similarities + favor_A/favor_B（可对齐差异）+ rule；比较对象可以是病例–病例或假设–假设。</p>
+</div><div class="card">
+<h3>N7 · 专家临床推理的神经证据（有限） <span class="tag lit">弱迁移；明确信息缺口</span></h3>
+<p><span class="tag">背景问题+场景</span> 背景问题：医生专家如何在模糊病例上鉴别？</p>
+<p><b>神经/生物学主张（核实）：</b>illness script / 再认推理文献；少量 fMRI：专家在模糊病例连接更强、WM/PFC 与难度/专长有关（Durning 2020；Hruska 2016）。</p>
+<p><b>支持到什么程度：</b>支持到：有初探；不支持直接导出 mNGS 特征工程。缺口大。</p>
+<p><b>迁到 mNGS：</b>mNGS：只作动机——专家依赖结构化脚本与难度调节的深加工；我们用四通道脚本 + 模糊时加重比较与质检。不声称神经等价。</p>
+</div>
+
+
+<h2>5. 迁移设计草案：算法 / Workflow / Agent Harness 记忆</h2>
+<div class="warnbox box"><b>声明：</b>以下是文献启发的工程设计，<b>尚未在本项目验证</b>，不声称提升了测试集准确率。指标口径若提及，仅引用交接文档已有汇总（如 E1 126/200、v2 119/200）。</div>
+
+<h3>5.1 背景问题组织（按在干什么）</h3>
+<ol>
+<li><b>整例有无感染（S1）</b>：输入整例四通道 → 输出感染/阴性倾向 + 依据。</li>
+<li><b>条目真病原 vs 背景（S2）</b>：输入同一物种的两种导向假设 → 输出可对齐差异与逐条判决（对应交接优化 6、7）。</li>
+<li><b>真凶 vs 竞争菌（S3）</b>：输入两个物种假设 → 结构对齐后比差异。</li>
+<li><b>经验更新（长期训练）</b>：输入错例/对照实验净效应 → 更新情景库与规则库（对应优化 3–5）。</li>
+</ol>
+
+<h3>5.2 核心算法：Align–Diff–Update（ADU）</h3>
+<ol>
+<li><b>Align（模式完成式检索 + 结构对齐）</b>：用部分线索从情景库取相似病例/笔记；在共同框架上对齐四通道字段。</li>
+<li><b>Diff（模式分离式判别）</b>：只把挂在共同维度上的差异当作候选判别特征；记录 alignable_diffs。</li>
+<li><b>Decide</b>：规则系统先给出可解释判决；程序系统提供阈值/统计先验；冲突则标 uncertain，禁止整例一刀切清掉弱 P2。</li>
+<li><b>Update（预测误差门控）</b>：有金标准或折外对照后算误差；误差大才更新权重/采纳笔记；数字字段只许程序复算填入。</li>
+<li><b>Consolidate（CLS 交错）</b>：定期把高频、质检通过的差异规则蒸馏进语义规则库；回放时交错 S1–S7 与菌类型，避免单一阴性轴主导。</li>
+</ol>
+
+<h3>5.3 Agent Harness 记忆模块（建议拆分）</h3>
+<table>
+<tr><th>模块</th><th>类脑类比</th><th>存什么</th><th>读写时机</th></tr>
+<tr><td>Episodic Case Pair Store</td><td>海马情景 / 模式分离编码</td><td>匿名化病例对、对齐后的同异、反馈、策略轴</td><td>每次比较写入；检索用部分线索</td></tr>
+<tr><td>Alignable Diff Index</td><td>可对齐差异显影</td><td>维度→区分力统计（按菌类型分层）</td><td>Decide 时读；Update 时写</td></tr>
+<tr><td>Rule Scratchpad (COVIS-RB)</td><td>PFC 规则系统</td><td>相同点/不同点/区分规则正文（无自造数字）</td><td>推理时读；质检通过才晋升</td></tr>
+<tr><td>Procedural Priors (COVIS-II)</td><td>纹状体程序系统</td><td>SMRN/NC 等阈值、E1 类证据分</td><td>始终可读；由程序计算</td></tr>
+<tr><td>PE / Credit Gate</td><td>多巴胺预测误差</td><td>错判、净 flips、拒绝采纳原因</td><td>门控更新；记录审计</td></tr>
+<tr><td>Consolidation Queue</td><td>CLS 交错巩固</td><td>待回放笔记与分层批次</td><td>离线巩固任务</td></tr>
+</table>
+
+<h3>5.4 输入 / 输出数据样式（示意）</h3>
+<div class="io">{
+  &quot;task&quot;: &quot;S2 真P2 vs 背景菌（示意，非真实病例）&quot;,
+  &quot;compare&quot;: {&quot;A&quot;: &quot;候选菌X=真病原假设&quot;, &quot;B&quot;: &quot;候选菌X=背景/污染假设&quot;},
+  &quot;channels&quot;: {
+    &quot;clinical&quot;: {&quot;shared&quot;: [&quot;发热&quot;], &quot;favor_A&quot;: [&quot;病灶与该菌常见感染部位一致&quot;], &quot;favor_B&quot;: [&quot;无感染灶且定植史&quot;]},
+    &quot;lab&quot;: {&quot;shared&quot;: [&quot;WBC升高&quot;], &quot;favor_A&quot;: [&quot;近窗CRP持续升高&quot;], &quot;favor_B&quot;: [&quot;炎症已回落&quot;]},
+    &quot;mngs&quot;: {&quot;shared&quot;: [&quot;检出同一物种&quot;], &quot;favor_A&quot;: [&quot;SMRN/NC 比值高&quot;], &quot;favor_B&quot;: [&quot;接近NC&quot;]},
+    &quot;time&quot;: {&quot;shared&quot;: [&quot;同一送检窗口&quot;], &quot;favor_A&quot;: [&quot;症状高峰同期&quot;], &quot;favor_B&quot;: [&quot;症状高峰已过&quot;]}
+  },
+  &quot;alignable_diffs&quot;: [&quot;SMRN/NC&quot;, &quot;近窗炎症轨迹&quot;, &quot;定植部位一致性&quot;],
+  &quot;rule_candidate&quot;: &quot;若 SMRN/NC 低且近窗炎症回落且部位不符 → 倾向背景（须训练集复算阈值，禁止模型自造数字）&quot;,
+  &quot;memory_write&quot;: {
+    &quot;episodic&quot;: &quot;病例对ID + 四通道对齐结果 + 金标准反馈&quot;,
+    &quot;semantic_rule&quot;: &quot;仅当质检+对照实验净提升后写入规则库&quot;,
+    &quot;prediction_error&quot;: &quot;仅错判或对照负增益时上调更新幅度&quot;
+  }
+}</div>
+
+
+<h2>4. CogSci 2026 会议内相关论文（官方条目链接）</h2>
+<div class="box">扫描官方 1131 条摘要；下列为与模式分离、类别学习、比较/关系、预测误差、知觉学习、海马巩固等较贴近的精选。分类领域若来自规则试点请勿当成人工金标准。</div>
+<table>
+<tr><th>#</th><th>题名</th><th>链接</th><th>一句话</th><th>相关度</th></tr>
+<tr><td>1</td><td>Effects of surprising rewards on pattern separation<br><span style='color:#666;font-size:12px'>Zhou, Dale, Irizarry-Martínez, Gimarie, Guo, Jianle, Kim, Soyun, Janecek, John, Tuteja, Nandita, Meza, Novelle, McMillan, Liv 等11人</span></td><td><a href='https://escholarship.org/uc/item/8vc7x80s'>官方条目</a></td><td>奖励预测误差/惊喜奖励如何影响模式分离，直接连海马辨别与强化学习</td><td><span class='tag hi'>极高</span></td></tr><tr><td>2</td><td>Effect of Retention Interval on Mnemonic Processing in the Mnemonic Similarity Task<br><span style='color:#666;font-size:12px'>Gogate, Atharva Sunil, Vasudevan, Hurshitha, DONGAONKAR, BHAKTEE</span></td><td><a href='https://escholarship.org/uc/item/2sz9h45s'>官方条目</a></td><td>Mnemonic Similarity Task 是行为层模式分离范式，保留间隔影响辨别</td><td><span class='tag mid'>高</span></td></tr><tr><td>3</td><td>The Cost of Precision: Memory Discrimination and its Relationship to Traumatic Memories<br><span style='color:#666;font-size:12px'>Bouyeure, Antoine, Axmacher, Nikolai</span></td><td><a href='https://escholarship.org/uc/item/9zb31318'>官方条目</a></td><td>记忆精确辨别的代价，模式分离相关</td><td><span class='tag mid'>高</span></td></tr><tr><td>4</td><td>Human Hippocampal Replay as Search<br><span style='color:#666;font-size:12px'>Kandapath, Mishaal, Mekik, Can Serif</span></td><td><a href='https://escholarship.org/uc/item/1kn6w6pn'>官方条目</a></td><td>海马重放作为搜索，涉及记忆检索与巩固</td><td><span class='tag mid'>高</span></td></tr><tr><td>5</td><td>Stage-dependent directed connectivity in a PFC–thalamus–hippocampus circuit during sleep fMRI with cues for memory consolidation<br><span style='color:#666;font-size:12px'>Xiong, Yu, Cai, Yanfeng, Ning, Haoyu, Li, Dejing, Tian, Yin</span></td><td><a href='https://escholarship.org/uc/item/90q3s6gq'>官方条目</a></td><td>睡眠巩固中 PFC–丘脑–海马回路，互补学习系统相关</td><td><span class='tag mid'>高</span></td></tr><tr><td>6</td><td>Differential Effects of Top-Down and Bottom-Up Attention in Category Learning<br><span style='color:#666;font-size:12px'>Diaz, Francisca, Sloutsky, Vladimir</span></td><td><a href='https://escholarship.org/uc/item/5fc3g0sx'>官方条目</a></td><td>类别学习中自上而下/自下而上注意，对应注意加权</td><td><span class='tag hi'>极高</span></td></tr><tr><td>7</td><td>Feature, Alignment, and Supervision in Category Learning: A Comparative Approach With Children and Neural Networks<br><span style='color:#666;font-size:12px'>Qiu, Fanxiao, Leong, Oscar</span></td><td><a href='https://escholarship.org/uc/item/59h6v4hd'>官方条目</a></td><td>类别学习中的特征、对齐与监督——直接对接结构对齐</td><td><span class='tag hi'>极高</span></td></tr><tr><td>8</td><td>The Role of Comparison and Category Confusability on Concept Acquisition<br><span style='color:#666;font-size:12px'>Liao, Yongfu, Corral, Daniel</span></td><td><a href='https://escholarship.org/uc/item/3sj0v87q'>官方条目</a></td><td>比较与类别易混度对概念获得的作用，贴近 A/B 鉴别</td><td><span class='tag hi'>极高</span></td></tr><tr><td>9</td><td>Decoding Abstract Relations: Investigating the Neural Representation of Relational Categories in the Human Brain<br><span style='color:#666;font-size:12px'>Dunn, Anthony Tyler, Alfred, Katherine L, Ichien, Nicholas, Aubrey, Brianna, Baia, Sophia Rose, Bunge, Silvia, Kraemer, David J. M.</span></td><td><a href='https://escholarship.org/uc/item/1p24m7tr'>官方条目</a></td><td>关系类别的神经表征，比较/关系推理</td><td><span class='tag hi'>极高</span></td></tr><tr><td>10</td><td>An Episodic Memory Model Can Account for Reinforcement Learning in Humans<br><span style='color:#666;font-size:12px'>Masís, Javier Alejandro, Strittmatter, Younes, Cohen, Jonathan</span></td><td><a href='https://escholarship.org/uc/item/1cm917kw'>官方条目</a></td><td>情景记忆模型解释人类强化学习，连接 episodic memory 与 PE</td><td><span class='tag mid'>高</span></td></tr><tr><td>11</td><td>From Learning to Retention: Reinforcement Learning and Episodic Memory Accounts of Association Learning<br><span style='color:#666;font-size:12px'>Rahgosha, Pouria, Moss, Jarrod</span></td><td><a href='https://escholarship.org/uc/item/19z59860'>官方条目</a></td><td>联想学习的 RL 与情景记忆双账户</td><td><span class='tag mid'>高</span></td></tr><tr><td>12</td><td>Dissociating Cortical Signatures of Semantic Prediction Error and Lexical Surprisal during Naturalistic Language Processing<br><span style='color:#666;font-size:12px'>Gupta, Siddharth, Lopopolo, Alessandro, Rabovsky, Milena</span></td><td><a href='https://escholarship.org/uc/item/98c8q0mw'>官方条目</a></td><td>语义预测误差皮层标记（语言域，作 PE 旁证）</td><td><span class='tag lo'>中</span></td></tr><tr><td>13</td><td>Towards a Hippocampus–Neocortex Inspired Two-Stage Diffusion Framework for Single-Image Dehazing<br><span style='color:#666;font-size:12px'>Liu, Xinyue, Liu, Jiayu, wu, junchi, Zong, Linlin, Liang, Wenxin</span></td><td><a href='https://escholarship.org/uc/item/26b196d5'>官方条目</a></td><td>海马–新皮层两阶段启发的算法迁移示例（非诊断域）</td><td><span class='tag lo'>中</span></td></tr><tr><td>14</td><td>Online Games for Perceptual Learning: Assessing Acquired Affective Connotations of Sounds<br><span style='color:#666;font-size:12px'>Lieck, Robert, Eerola, Tuomas</span></td><td><a href='https://escholarship.org/uc/item/3np0w5p3'>官方条目</a></td><td>知觉学习训练范式</td><td><span class='tag lo'>中</span></td></tr><tr><td>15</td><td>Analogical Reasoning about THINGS<br><span style='color:#666;font-size:12px'>Ludwig, Tobias, Hege, Paul, Rastelli, Clara, Siegel, Markus</span></td><td><a href='https://escholarship.org/uc/item/8mx739q0'>官方条目</a></td><td>类比推理，承接 Coco 结构映射侧</td><td><span class='tag mid'>高</span></td></tr>
+</table>
+<p class="meta">说明：宽口径关键词命中很多（如任意 “comparison/category”），上表是人工收紧后的迁移相关子集，不是“会议只有这些”。标题收紧命中共 16 条，上表覆盖其中迁移价值较高者。</p>
+
+<h2>6. 经典神经文献清单（核实用）</h2>
+<table>
+<tr><th>#</th><th>题名</th><th>链接</th><th>一句话</th><th>支持程度</th></tr>
+<tr><td>1</td><td>Pattern separation in the human hippocampal CA3 and dentate gyrus（2008）<br><span style='color:#666;font-size:12px'>Bakker, Kirwan, Miller, Stark · Science</span></td><td><a href='https://doi.org/10.1126/science.1152882'>链接</a></td><td>高分辨率 fMRI：DG/CA3 对相似诱饵更像新刺激（模式分离），CA1 更像重复（偏向完成）</td><td>支持人类海马亚区分离：DG/CA3 模式分离、CA1 更偏模式完成倾向</td></tr><tr><td>2</td><td>Pattern separation in the hippocampus（2011）<br><span style='color:#666;font-size:12px'>Yassa &amp; Stark · Trends in Neurosciences (review)</span></td><td><a href='https://doi.org/10.1016/j.tins.2011.06.006'>链接</a></td><td>综述齿状回/CA3 模式分离与行为 mnemonic discrimination</td><td>综述级支持；具体亚区定位仍有方法学争议与后续修正</td></tr><tr><td>3</td><td>A neural substrate of prediction and reward（1997）<br><span style='color:#666;font-size:12px'>Schultz, Dayan, Montague · Science</span></td><td><a href='https://doi.org/10.1126/science.275.5306.1593'>链接</a></td><td>多巴胺神经元编码奖励预测误差（RPE）</td><td>强支持：灵长类多巴胺发放与 RPE 一致；人类证据多为间接（fMRI/PET）</td></tr><tr><td>4</td><td>Human category learning 2.0（2011）<br><span style='color:#666;font-size:12px'>Ashby &amp; Maddox · Annals of the New York Academy of Sciences / PMC3076539</span></td><td><a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3076539'>链接</a></td><td>COVIS：规则系统（PFC/前扣带/尾状核头）vs 信息整合/程序系统（纹状体等）；海马助规则长期保持</td><td>模型+多实验支持双系统；具体边界任务依赖，有争议</td></tr><tr><td>5</td><td>Category learning in the brain（2010）<br><span style='color:#666;font-size:12px'>Seger &amp; Miller · Annual Review of Neuroscience / PMC3709834</span></td><td><a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3709834'>链接</a></td><td>类别学习涉及多回路：前额叶规则、基底神经节、内侧颞叶等分工综述</td><td>综述支持多系统；非单一通路</td></tr><tr><td>6</td><td>Why there are complementary learning systems in the hippocampus and neocortex（1995）<br><span style='color:#666;font-size:12px'>McClelland, McNaughton, O’Reilly · Psychological Review</span></td><td><a href='https://doi.org/10.1037/0033-295X.102.3.419'>链接</a></td><td>CLS：海马快速稀疏情景编码；新皮层慢速交错整合，避免灾难性干扰</td><td>经典计算神经科学框架；后续有更新但仍为核心参照</td></tr><tr><td>7</td><td>Complementary Learning Systems（2014）<br><span style='color:#666;font-size:12px'>O’Reilly, Bhattacharyya, Howard, Ketz · Cognitive Science</span></td><td><a href='https://doi.org/10.1111/j.1551-6709.2011.01214.x'>链接</a></td><td>CLS 框架复盘：海马稀疏模式分离 vs 皮层重叠缓慢学习</td><td>对 1995 主张的延续与细化</td></tr><tr><td>8</td><td>The reverse hierarchy theory of visual perceptual learning（2004）<br><span style='color:#666;font-size:12px'>Ahissar &amp; Hochstein · Trends in Cognitive Sciences</span></td><td><a href='https://doi.org/10.1016/j.tics.2004.08.011'>链接</a></td><td>知觉学习反向层级：先高层粗糙分类，再向低层精细；注意引导学什么</td><td>有影响力的理论；并非所有知觉学习任务完全符合</td></tr><tr><td>9</td><td>The hippocampus supports multiple cognitive processes through relational binding and comparison（2012）<br><span style='color:#666;font-size:12px'>Olsen, Moses, Riggs, Ryan · Frontiers in Human Neuroscience</span></td><td><a href='https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2012.00146/full'>链接</a></td><td>海马通过关系绑定与比较支持多种认知；CA1 等与比较/期望违背相关</td><td>综述+引用 fMRI/颅内证据；“比较”机制仍在发展中</td></tr><tr><td>10</td><td>Integrating memories in the human brain: Hippocampal-midbrain encoding of overlapping events（2008）<br><span style='color:#666;font-size:12px'>Shohamy &amp; Wagner · Neuron</span></td><td><a href='https://doi.org/10.1016/j.neuron.2008.09.027'>链接</a></td><td>重叠事件整合：海马–中脑编码（Coco 已核实；本轮作承接）</td><td>单篇强实验；Coco 已用，本轮不重复展开为新发现</td></tr><tr><td>11</td><td>Thinking fast or slow? fMRI reveals stronger connectivity when experienced neurologists diagnose ambiguous cases（2020）<br><span style='color:#666;font-size:12px'>Durning et al. · PMC7425520</span></td><td><a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7425520'>链接</a></td><td>经验神经科医生在模糊病例诊断时连接更强；illness script 背景</td><td>有临床推理神经影像；样本小、任务非 mNGS/感染鉴别，迁移需谨慎</td></tr><tr><td>12</td><td>Working memory, reasoning, and expertise in medicine—insights using functional neuroimaging（2016）<br><span style='color:#666;font-size:12px'>Hruska et al. · Adv Health Sci Educ</span></td><td><a href='https://doi.org/10.1007/s10459-015-9649-2'>链接</a></td><td>医学专家与学生对病例难度的前额叶/工作记忆相关活动差异</td><td>支持临床推理依赖 WM/PFC；非直接给出鉴别特征算法</td></tr>
+</table>
+
+<h2>7. Top20 综合论文表（痕迹库同构）</h2>
+<table>
+<tr><th>排名</th><th>题名</th><th>链接</th><th>一句话</th><th>相关度</th></tr>
+<tr><td>1</td><td>Pattern separation in the human hippocampal CA3 and dentate gyrus (2008)</td><td><a href='https://doi.org/10.1126/science.1152882'>链接</a></td><td>高分辨率 fMRI：DG/CA3 对相似诱饵更像新刺激（模式分离），CA1 更像重复（偏向完成）</td><td>极高</td></tr><tr><td>2</td><td>Pattern separation in the hippocampus (2011)</td><td><a href='https://doi.org/10.1016/j.tins.2011.06.006'>链接</a></td><td>综述齿状回/CA3 模式分离与行为 mnemonic discrimination</td><td>极高</td></tr><tr><td>3</td><td>A neural substrate of prediction and reward (1997)</td><td><a href='https://doi.org/10.1126/science.275.5306.1593'>链接</a></td><td>多巴胺神经元编码奖励预测误差（RPE）</td><td>极高</td></tr><tr><td>4</td><td>Human category learning 2.0 (2011)</td><td><a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3076539'>链接</a></td><td>COVIS：规则系统（PFC/前扣带/尾状核头）vs 信息整合/程序系统（纹状体等）；海马助规则长期保持</td><td>极高</td></tr><tr><td>5</td><td>Category learning in the brain (2010)</td><td><a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3709834'>链接</a></td><td>类别学习涉及多回路：前额叶规则、基底神经节、内侧颞叶等分工综述</td><td>极高</td></tr><tr><td>6</td><td>Why there are complementary learning systems in the hippocampus and neocortex (1995)</td><td><a href='https://doi.org/10.1037/0033-295X.102.3.419'>链接</a></td><td>CLS：海马快速稀疏情景编码；新皮层慢速交错整合，避免灾难性干扰</td><td>极高</td></tr><tr><td>7</td><td>Complementary Learning Systems (2014)</td><td><a href='https://doi.org/10.1111/j.1551-6709.2011.01214.x'>链接</a></td><td>CLS 框架复盘：海马稀疏模式分离 vs 皮层重叠缓慢学习</td><td>极高</td></tr><tr><td>8</td><td>The reverse hierarchy theory of visual perceptual learning (2004)</td><td><a href='https://doi.org/10.1016/j.tics.2004.08.011'>链接</a></td><td>知觉学习反向层级：先高层粗糙分类，再向低层精细；注意引导学什么</td><td>高</td></tr><tr><td>9</td><td>The hippocampus supports multiple cognitive processes through relational binding and comparison (2012)</td><td><a href='https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2012.00146/full'>链接</a></td><td>海马通过关系绑定与比较支持多种认知；CA1 等与比较/期望违背相关</td><td>高</td></tr><tr><td>10</td><td>Thinking fast or slow? fMRI reveals stronger connectivity when experienced neurologists diagnose ambiguous cases (2020)</td><td><a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7425520'>链接</a></td><td>经验神经科医生在模糊病例诊断时连接更强；illness script 背景</td><td>高</td></tr><tr><td>11</td><td>Working memory, reasoning, and expertise in medicine—insights using functional neuroimaging (2016)</td><td><a href='https://doi.org/10.1007/s10459-015-9649-2'>链接</a></td><td>医学专家与学生对病例难度的前额叶/工作记忆相关活动差异</td><td>高</td></tr><tr><td>12</td><td>Effects of surprising rewards on pattern separation [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/8vc7x80s'>链接</a></td><td>奖励预测误差/惊喜奖励如何影响模式分离，直接连海马辨别与强化学习</td><td>极高</td></tr><tr><td>13</td><td>Effect of Retention Interval on Mnemonic Processing in the Mnemonic Similarity Task [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/2sz9h45s'>链接</a></td><td>Mnemonic Similarity Task 是行为层模式分离范式，保留间隔影响辨别</td><td>高</td></tr><tr><td>14</td><td>The Cost of Precision: Memory Discrimination and its Relationship to Traumatic Memories [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/9zb31318'>链接</a></td><td>记忆精确辨别的代价，模式分离相关</td><td>高</td></tr><tr><td>15</td><td>Human Hippocampal Replay as Search [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/1kn6w6pn'>链接</a></td><td>海马重放作为搜索，涉及记忆检索与巩固</td><td>高</td></tr><tr><td>16</td><td>Stage-dependent directed connectivity in a PFC–thalamus–hippocampus circuit during sleep fMRI with cues for memory consolidation [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/90q3s6gq'>链接</a></td><td>睡眠巩固中 PFC–丘脑–海马回路，互补学习系统相关</td><td>高</td></tr><tr><td>17</td><td>Differential Effects of Top-Down and Bottom-Up Attention in Category Learning [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/5fc3g0sx'>链接</a></td><td>类别学习中自上而下/自下而上注意，对应注意加权</td><td>极高</td></tr><tr><td>18</td><td>Feature, Alignment, and Supervision in Category Learning: A Comparative Approach With Children and Neural Networks [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/59h6v4hd'>链接</a></td><td>类别学习中的特征、对齐与监督——直接对接结构对齐</td><td>极高</td></tr><tr><td>19</td><td>The Role of Comparison and Category Confusability on Concept Acquisition [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/3sj0v87q'>链接</a></td><td>比较与类别易混度对概念获得的作用，贴近 A/B 鉴别</td><td>极高</td></tr><tr><td>20</td><td>Decoding Abstract Relations: Investigating the Neural Representation of Relational Categories in the Human Brain [CogSci2026]</td><td><a href='https://escholarship.org/uc/item/1p24m7tr'>链接</a></td><td>关系类别的神经表征，比较/关系推理</td><td>极高</td></tr>
+</table>
+
+<h2>8. 信息缺口与待入库经验</h2>
+<ul>
+<li>专家临床鉴别诊断的神经证据仍稀疏：有 illness script/工作记忆/模糊病例 fMRI，但没有“两病例四通道相同点/不同点”任务的直接神经数据，更没有 mNGS 场景</li><li>模式分离“行为=齿状回”并非无争议；近年有研究提示海马外区域也参与</li><li>多巴胺 RPE 人类证据多为 BOLD/间接标记，不能等同灵长类单细胞</li><li>COVIS 双系统边界任务依赖，信息整合系统细节有修订</li><li>未登录 CNKI/万方/PsycINFO 数据库本体；Exa/Tavily MCP 未授权，主要用 CLI tvly + 本地官方库</li><li>本轮未做任何诊断实验，不声称准确率提升</li><li>Notion 项目标签无现成「mNGS/cogsci」选项，将用 pathogen-diagnosis + 致病菌诊断，并在正文注明</li>
+<li>待交经验馆：ADU 工作流与六模块记忆拆分；“PE 门控更新 vs 用过即采纳”对照；“模式分离式差异指纹”避免相似笔记互相覆盖。</li>
+</ul>
+
+<div class="footer">
+本地产物：/workspace/cogsci-mngs-neuro-ddx/ · 站点：本页 · 全景目录：<a href="../panorama.html">panorama.html</a><br>
+旧根路径 https://nnnoxin.github.io/cogsci-2026-panorama/ 现为站点首页，全景目录见首页入口或 /panorama.html
+</div>
+</div>
+</body></html>
