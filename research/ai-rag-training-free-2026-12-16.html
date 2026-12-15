@@ -1147,4 +1147,4 @@ details{background:#fff;border:1px solid var(--line);border-radius:10px;margin:8
 <script>
 (function(){if(window.parent===window)return;function pageOf(h){h=(h||'').split('#')[0].split('?')[0];if(/(^|\/)index\.html$/.test(h)||h==='../'||h==='./')return 'home';if(/panorama\.html$/.test(h))return 'panorama';if(/neuro-ddx/.test(h))return 'neuro';if(/coco-ab/.test(h))return 'coco';if(/ai-rag-training-free/.test(h))return 'aitf';return null;}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(/^https?:/i.test(h)||h.charAt(0)==='#')return;var p=pageOf(h);if(!p)return;e.preventDefault();parent.postMessage({type:'switch-page',page:p},'*');},true);})();
-<\/script></body></html>
+</script></body></html>
